@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T11:00:51.441910+00:00",
+ "generated_at": "2026-12-04T20:29:55.622298+00:00",
  "follows": [
   {
    "id": "england-cricket",
@@ -81,124 +81,424 @@
  ],
  "news": [
   {
-   "follow_id": "newcastle",
-   "title": "Premier League Weekend Preview: Derby Day Headlines Weekend As Arsenal Go To Spurs And Newcastle Host Sunderland",
-   "source": "OLBG",
-   "site": "https://www.olbg.com",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU2k4WHJmRjRRWFlaWVhTUWh4ZVVuZHFhbVlJamRtLTVZdGM5YXl4VE1sdFBvcEN4cDhmLU9JZWNFMUxpaEdFMlFZLUpQemswU1lqcDdlNUxqMGJoeFZNSlRqQl8wa0duQnV1V2U3SFZlSk0ySXdsMHhMX056YjVyT2xSMUJjeE9XdTRxbWMwVVdxaFYyUHdqdEdmN3NuZmxBSVdvTEZiU0piNmtiMWtKMklEX2ZyeEZ4TzRzUlRtQjREczY0UklTdUNjQQ?oc=5",
-   "published_at": "2026-12-04T10:18:45+00:00",
+   "follow_id": "bath",
+   "title": "Bath Rugby v Bristol Bears LIVE: Play-by-play Gallagher PREM updates from the Recreation Ground",
+   "source": "Somerset Live",
+   "site": "https://www.somersetlive.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQjVlNkh2aE40WlVIbVdiQjFPd2dISmhZcTZWMDI3YXc4TmVyXzlFakJvY3hQZEFCeFROVkNsbllSSVlyMjJzbkE4TlVNVWFINjZoTDg4eU5rUDFBRHN3N3dBanJueDdkejFJd2VuYVlaU2ZIMnlNaWlaODZnRDZOZVJNMDlXd0ZOME1DVQ?oc=5",
+   "published_at": "2026-12-04T20:20:52+00:00",
    "lang": "en",
    "img_tried": true,
-   "article_url": "https://www.olbg.com/news/premier-league-weekend-preview-derby-day-headlines-weekend-arsenal-go-spurs-and-newcastle-host-sunderland",
-   "image": "https://olbgimages.co.uk/image-cache?src=https://olbgimages.co.uk/storage/gallery/news-featured-images/copy-of-featured-image-2026-08-21t112757751.png&w=1200&h=630&zc=1"
+   "article_url": "https://www.somersetlive.co.uk/sport/other-sport/bath-rugby-v-bristol-bears-11267210",
+   "image": "https://i2-prod.somersetlive.co.uk/article8912135.ece/ALTERNATES/s1200d/0_GettyImages-1247451966.jpg"
   },
   {
    "follow_id": "mcilroy",
-   "title": "‘I played with a little bit more freedom today’ – Rory McIlroy shoots 68 to lurk just six shots off Melbourne lead",
-   "source": "Irish Independent",
-   "site": "https://www.independent.ie",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQkM3bHNoNU5kVnZwQUh1ZjN4RHpaaW56UFdLRUZYb3RsTnJtZ2pVbFg4Y19SbC05UGdqNVFNTzdkSFVjRFFFcFhFWmpfcVh3Sl9RdWkzNVhrSTBZUWFSM1NoVTJqTjNzXzlkaUdBU0dfZENWZXRycFY5VGt3cVZNbXNJQ0hwUzlzdTJGdE51UWU1N180WVNCVGtzSkJqN01OUm9IbDRTcWNhWk5KSVNtQ09laS1Ob2JtLXpaa1Zpd293ZUdIQ3pKTWZNOUN6VVhSWklvZTh6dlpBbkxXMER5Y1F2Zi1tZ0VoTGM4VVEzOW56ZzBBM09PUA?oc=5",
-   "published_at": "2026-12-04T10:04:00+00:00",
+   "title": "‘Would Feel Like Bryson’s Possibly Won’: Rory McIlroy’s YouTube Golf Stance Revealed by Golf Influencer Amid Wild Collaboration Pitch",
+   "source": "شبكة تواصل الإخبارية",
+   "site": "https://twaslnews1.twaslnews.com",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lUy1nWjE4R2FIVUVWdmEyNzAxUXhUUGR4LVpUUUNjaEh3V3BveWFtbmxNNm45bHY4N0E4RVlyOVkwQWYtcVBJS19MNGxTLXk2NFNr?oc=5",
+   "published_at": "2026-12-04T20:18:50+00:00",
    "lang": "en",
    "img_tried": true,
-   "article_url": "https://www.independent.ie/sport/golf/i-played-with-a-little-bit-more-freedom-today-rory-mcilroy-shoots-68-to-lurk-just-six-shots-off-melbourne-lead/a/165539312.html",
+   "article_url": "https://twaslnews1.twaslnews.com/8853549/",
+   "image": "https://twaslnews1.twaslnews.com/wp-content/uploads/2026/12/Rory-McIlroy-2026-Amgen-Irish-Cup-1200x675.jpg"
+  },
+  {
+   "follow_id": "newcastle",
+   "title": "Dan Burn told to take Newcastle stars to go to the PUB by legend ahead of derby",
+   "source": "The Sun",
+   "site": "https://www.thesun.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV0RPZ3JsbW8xSmNNbXNfUXBobURhcE5sQUtaRGZLZUNYOXFZbldWSUNVcmNLcENsYno3dTNzejZLOHNLcTBUTjU1ckdUVXg4Zld4am9SZ25nZWE5SFp1eEtrTUFXbExlNHM3Q2dEY0FhVWtCT0laYURuY1ZuNVh1MVhLQXZQLVE?oc=5",
+   "published_at": "2026-12-04T20:16:00+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://www.thesun.co.uk/sport/41257471/newcastle-sunderland-derby-david-ginola/",
+   "image": "https://www.thesun.co.uk/wp-content/uploads/2026/12/crop-41257681.jpg?quality=90&#038;strip=all&#038;w=1920&#038;h=1080&#038;crop=1"
+  },
+  {
+   "follow_id": "newcastle",
+   "title": "Lewis Hall: Two reasons for Liverpool final decision on signing Newcastle star revealed with deal signed",
+   "source": "Football365",
+   "site": "https://www.football365.com",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQck80N2tzVXhhalFIdkRfTy1hTHVROV9tZnNsOHhOeDYtYlVjREt4ZGVMREZDbi1xdHRxaWM5N1dwUi1kcjNidlhTRXhVSDdjSldxME9lay00UnJ3cG5uTnJ0YzR4ZUlXQW1ySEYxMzZkRkNRVTRrUmtpc2wxcDdoODUwTzRhbkdPNUR2Nklyd2pOY0E5Q1I4c0NMS2lmcUNWbEQwMEJPSUptMjlHb1NWUkgwdFAyYURGa3ZvdVE3WGRSUQ?oc=5",
+   "published_at": "2026-12-04T20:15:00+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://www.football365.com/news/lewis-hall-two-reasons-liverpool-final-decision-signing-newcastle-star-revealed-deal-agreed",
+   "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/12/03092324/newcastle-left-back-lewis-hall-liverpool-badge.jpg"
+  },
+  {
+   "follow_id": "newcastle",
+   "title": "Gueke rocket completes comeback to beat Newcastle and seal FA Youth Cup progress",
+   "source": "Manchester City FC",
+   "site": "https://www.mancity.com",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRkJmZ1YxZkkyWW9OTlNRWUVfc00yMFRoTnFpbkdaZGJXcHY2bVhpbmxacE9VVmNCV2ZYTkVua19kdURrWFRQV0tSQi1NSUt4M09WQjJVODNzbjRvbnJHQnFFU24tdVczT21CaVVwRV8xMjNOZUdhb283WTBaWFBuVUFDalphSDk3bGk5NlZILUpPN3FTdkR5MHJVQzdtR2hxUjQyYm1mV0R6dw?oc=5",
+   "published_at": "2026-12-04T19:55:16+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://www.mancity.com/news/eds-academy/newcastle-united-fa-youth-cup-match-report-december-2026-63931998",
+   "image": "https://www.mancity.com/meta/media/2mxpw54c/newcastle-u18-report-if-win.jpg"
+  },
+  {
+   "follow_id": "newcastle",
+   "title": "Latest. Newcastle United recruiting three representatives to Fan Advisory Board",
+   "source": "Newcastle United",
+   "site": "https://www.newcastleunited.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZVdNVUFPX2FLWlJMOU90Y0lXdlpVUXIzdUpfdk00TG00VU9iWWNuS1Zucklab1lidldtVDVFX0hHRXBYS2thTW5GYVltX1FIOWs5cEFvYTI1S0sxQ2FRTUVwNHZ6ZjJXQUF3QnJvTmlIMjhhdDRrN1pMUHVhQ3dabXpKVGJRUktkdEEtWjJFZWdoQ2RKZmtNYVFXam11OGc5bWJBbGJ5NDBkLWdGUjVuZA?oc=5",
+   "published_at": "2026-12-04T19:47:44+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://www.newcastleunited.com/en/news/newcastle-united-recruiting-three-representatives-to-fan-advisory-board",
+   "image": "https://images.ctfassets.net/9ec6988xevcz/38VCw5pjR6FXbyiy9FzzTa/bfbff5562bd8d886a6a443c426e0b6f5/GettyImages-2277102362_Cropped.jpg?w=1200&h=630&fit=fill&f=face"
+  },
+  {
+   "follow_id": "bath",
+   "title": "Bath Rugby Hosts Bristol Bears in Premiership Derby",
+   "source": "cwibc.co.id",
+   "site": "https://cwibc.co.id",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUZEFGVVd6LWo3T3FESXVycHRER0JXcU42WGdDSmVqSFljQy1ZNmVzTE8wTGY5aWxacVQ4QU1HbnhteVhRUEtEY1U5YmNGUEV0dm1BdzV4TnpZclJ2MWhxUUJDYw?oc=5",
+   "published_at": "2026-12-04T19:44:00+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://cwibc.co.id/en/bath-bristol-premiership-derby",
+   "image": "https://cdn.cwibc.co.id/media/images/2026/12/XcNJIxOX1A.jpeg?location=1&width=1200&height=674&quality=80&watermark=1"
+  },
+  {
+   "follow_id": "newcastle",
+   "title": "Will Jaissle Make Any Changes? | 4-2-3-1 Newcastle United Predicted Lineup Vs Sunderland",
+   "source": "Yahoo Sports",
+   "site": "https://sports.yahoo.com",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONG9OWnRiRTFFbE1sbzRiUHk1WlpzOVFJNE40R21Oalc5OE44d092bU9oUWs4b2lZZTFkNkdkSlF5SGtIbXlPZ080Z3Jabm1FQmM3Zk5OelZDa0lRZEpKdFFtbUczcUdQVDVTNEFfdHFVM2dtcy05VEYtdC00TzhkM09SMA?oc=5",
+   "published_at": "2026-12-04T19:10:00+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://sports.yahoo.com/soccer/articles/jaissle-changes-4-2-3-191000348.html",
+   "image": "https://s.yimg.com/lo/mysterio/api/71caf3f43b0663dc4be7a66f28aac44d3fb34f344362b21c81f1f19f4a958f37/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_4th_official_articles_868%2Fa62eafacef1c7b05f0f6b94caec43fe5.jpg"
+  },
+  {
+   "follow_id": "newcastle",
+   "title": "Mauricio Pochettino tells Bruno Fernandes to improve manners after Newcastle outburst",
+   "source": "Read Man Utd",
+   "site": "https://readmanutd.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVkpmNGxmamQtaUE0TGpHSGF4REV0dGZYQzFsRU1yX0dfM1U1TFdyVVNEYmFnWGpTenp1bUhxd3NFY0h0X3JPVnZCWTVQeG5XOWI1VDNXTGpjb0lEckV4TXpYanBOZTFZdWd3RnBnYmpLM203S3ZXOEJtd3dYUmRWQWRfcTVESkJaSGRZUWo0ZzFDQVI5SGFxUW9ldjI5Zw?oc=5",
+   "published_at": "2026-12-04T18:53:28+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://readmanutd.com/2026/12/04/mauricio-pochettino-warns-bruno-fernandes-over-referee-conduct/",
+   "image": "https://media.readmanutd.com/readmanutd/sites/20/2026/12/OFS_260125_FUL_MUN_027-1-scaled.jpg"
+  },
+  {
+   "follow_id": "newcastle",
+   "title": "Sunderland in choppy waters as Jaissle eyes ‘big chance’ to end Newcastle’s wait",
+   "source": "The Guardian",
+   "site": "https://www.theguardian.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTWc1R3l6bFd3U2pfN0xBYlhsMTdrZVU5cEpBMzdCenA2bG05Q0ZNSFFiVk1Cd1ZveHZHSENVYWVLRnZwUUE3WHhvTnB2Z3Bhd2VGQVdyNEF0N2UyeTZmYlM0bHlVOGtxcmZOeU0yWmdkcHJ4YlFUZXREN0hVai1vYWw2QkJxVlV2cGdGZ1pBQTZab3pFbUs5UFA1V2FzN3NoS19Qd2pncnZqaXpWeUc1SlJ2bl8tQQ?oc=5",
+   "published_at": "2026-12-04T18:50:00+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://www.theguardian.com/football/2026/dec/04/newcastle-sunderland-regis-le-bris-matthias-jaissle-premier-league",
+   "image": "https://i.guim.co.uk/img/media/b109ccda97fdfb6975679c8bb588a5fcea18c6cb/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e2ee15e07c2e0ca8448c71527d8045d6"
+  },
+  {
+   "follow_id": "mcilroy",
+   "title": "Security Called Into Action During Rory McIlroy’s Australian Open Round",
+   "source": "Yahoo Sports",
+   "site": "https://sports.yahoo.com",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaG5wWHpmdW1IX2NDUHAyaHlldmJhZkN2bGEwNDZpSGxMaFF6YkJRSXRpM0M2dXFCbEF1Q1FEYmY1NFVhc1RWbUNQbUlLSUdXRUVqcDJtUmRiX3htRUk3YmZIemhwWWcwSkFRN1pRNm9YZkx4NGNmY25wUGJyRlNGd0FjRlc1bVFzdXdBWDNxZVNDQQ?oc=5",
+   "published_at": "2026-12-04T18:39:09+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://sports.yahoo.com/golf/articles/security-called-action-during-rory-183909177.html",
+   "image": "https://s.yimg.com/lo/mysterio/api/79dd00f5ea912c1f4fde0649103b230dc06013d8967a3a5586ec4d89ffaa882a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F1baba0d2f7467007086ed492f7548cf0.jpg"
+  },
+  {
+   "follow_id": "bath",
+   "title": "Gallagher PREM team news: Underhill back for Bath and international stars return",
+   "source": "TNT Sports",
+   "site": "https://www.tntsports.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQVhfXzdVQ0tLRVBQaHI1cnRSZ3M3c09uRmhqNmMyMjFJVl9VV3M2MVR1VFNqUmlhWkNZcllBTEp5SzYyMkVhWnd4WWpXV3NSWkVCTjNybmZ0YzJmLVNyQ0d3SzZjVG5ZWFFLdHo0SFp1bFBfVVNPbTJmWUI1d3EtMkVNdkNobk5MSVY3bHJZb04zVVVjUmhhNlZONnlIQk5RZHhLYUxGeUJ1d0x2UHpDZW5odmdkWU1VVGliTWZ6aDQ2UTV4TWZUa05Hb2NfRjhQNndIV2U5RTB0SGJYZnE2MUJraG5qWjd1UlY2cnQtT01FSlhBLXRBang4SEh4Zw?oc=5",
+   "published_at": "2026-12-04T18:17:00+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://www.tntsports.co.uk/rugby/prem/2026-2027/team-news-sam-underhill-returns-bath-bristol-bears-gloucester-leicester-tigers-nothampton-saints_sto23361628/story.shtml",
    "image": null
   },
   {
    "follow_id": "newcastle",
-   "title": "‘Would you want to go there?’ - Man Utd question for Lewis Hall as ex-England left-back mulls over transfer options for Newcastle defender",
-   "source": "Goal.com",
-   "site": "https://www.goal.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGo5Vmc3U0dDVWZkOHI2dzBtZ3p5TEdYMUZGTi1Wdm5jUFlUZnFBRVA1WDFjelNjRjhhYmQ2SHp6R05QaWNzUnZMVmtUNGlEdkNhV0J6R2E5b0RCU0dDVUp5dml6d29Rbm9SUFEya0M0clpfV0paX2NNZFNhRlNCUGMxcDJndHdhVmZNRDYzWXFhQUgxRGpXMjZiSnZ5Q2xLSnBvbDV0dkJKOUg5RUFnbGkycUk0SEo0aHI0ZV9oa0JjV2M?oc=5",
-   "published_at": "2026-12-04T09:58:32+00:00",
+   "title": "Latest. Forever United: Newcastle United remember those we have lost in 2026",
+   "source": "Newcastle United",
+   "site": "https://www.newcastleunited.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRF9vNG9ld042S3ByRG9RYVRZVTRLRjRjY2xKQU9iWGRwTFdWNlFhQ0N4XzZMQVkwbF9SVDY3YndvVVZ5dE1VTXEtMGRfVmN3dDIzTTgycTJCck5BX0oxVzlZR0UzOE9XcjYwWncyT1RvUTRCeGt4cUpNQmZTMjJ0bnA0d0h6bklnM0FjUE9Ja2JTaHJrRUxLb3pwZGtnV0tmSG1IVjMta3BfWEE?oc=5",
+   "published_at": "2026-12-04T17:28:39+00:00",
    "lang": "en",
    "img_tried": true,
-   "article_url": "https://www.goal.com/en-gb/news/man-utd-question-lewis-hall-england-left-back-transfer-newcastle-defender/blt4e95da375eb869c0",
-   "image": "https://assets.goal.com/images/v3/bltfb5c7424ddc309c9/GOAL%20-%20Blank%20WEB%20-%20Facebook%20-%202026-12-04T090701.953.png"
+   "article_url": "https://www.newcastleunited.com/en/news/forever-united-newcastle-united-remember-those-we-have-lost-in-2026",
+   "image": "https://images.ctfassets.net/9ec6988xevcz/6QRidP9NzbUqwGzP8xPhm6/f11f6033708a44b5eff6cb0fbe95b668/Minutes_applause.jpg?w=1200&h=630&fit=fill&f=face"
+  },
+  {
+   "follow_id": "bath",
+   "title": "Obano to make 200th Bath appearance when Bristol visit tonight",
+   "source": "Bath Echo",
+   "site": "https://www.bathecho.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdU1HR1ItMGtIeTQxdUxaNjFyaW5TUE1lTHZjRVFuWUlrN3hHWHg5SXhFNDRaRE9qZmphMDI0VUdWcFVVY19mQWhkZ2xlX2FIenJMV0k2VXBxY0xGYkxaSmpoM3BPU3Q5aVFYUjY5STZBTXZoNDZTTzdSMkNYclRkaEU0NFNxZ0JOWEVZR2xydEFXaDJtYzI3M0dDSmFtS21KXzAw?oc=5",
+   "published_at": "2026-12-04T16:57:03+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://www.bathecho.co.uk/news/sport/rugby/obano-200th-bath-appearance-bristol-visit-tonight-120980/",
+   "image": "https://www.bathecho.co.uk/uploads/2025/12/rec-271225-cred-rb.jpg"
+  },
+  {
+   "follow_id": "bath",
+   "title": "Bath Rugby vs Bristol Rugby - Player Statistics - Gallagher Prem 2027 - 5 Dec, 2026",
+   "source": "ESPN",
+   "site": "https://www.espn.com.au",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nYU5zbTlWQVhsdnJBMl83VjljSkIwdnZvb3pISnZYR21BRnM1ODRGRDlnT08zaUk2QzFWb2prQzRKLVZKU2F3SFdkQjBzNlhfSWZ3VDZjbThLY3J2ZUdpS2RPdW9ZOGtfdGhnN3JKcGd2Y0NoZEpLcWNsMA?oc=5",
+   "published_at": "2026-12-04T16:56:13+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://www.espn.com.au/rugby/playerstats/_/gameId/604639/league/267979",
+   "image": null
   },
   {
    "follow_id": "mcilroy",
-   "title": "Australian Open: Tom McKibbin in contention as Rory McIlroy fights back",
-   "source": "The Irish Times",
-   "site": "https://www.irishtimes.com",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdFdYQUdMUFQ5TExUZjVzQUVHZjl3SEUzNUoxZTk3Q1FUdWdXaXVEMjc0U1ZrdmQtek92S1NRb2loWnlFT2s2M0FSN0phQTVQX0Y5T2JPTk1IeXhUd0QtTTVlYTJPZkZHX1Y3WldhY1A5d0JJT2N5TGVvN1dxWG5HWlExVkJPUGdiUzVzQkFYQ0tMcFF4VFl0dHFNWE9FWElvdS14aFR6Ymx6LTFNUFRCa3J2eXhxdHo0NE5qWg?oc=5",
-   "published_at": "2026-12-04T09:35:42+00:00",
+   "title": "Rory McIlroy reveals reaction after seeing Tiger Woods in person for the first time in a year",
+   "source": "talkSPORT",
+   "site": "https://talksport.com",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZQnR6NDMzQ2U5X0tZWjJYZE5pcTFtOWdCX25QNnAzYTZ3dTJRd3pPUFFSWmt2V2NsVjRXdmQxaTJRbTZPQWdiOUlWOGdJTHEzSjF3NGZlYUdibzdqT25vbTE5TXJyQTlGbDcyd3NQcnlSb2tMWEVvUQ?oc=5",
+   "published_at": "2026-12-04T16:36:21+00:00",
    "lang": "en",
    "img_tried": true,
-   "article_url": "https://www.irishtimes.com/sport/golf/2026/12/04/australian-open-tom-mckibbin-in-contention-as-rory-mcilroy-fights-back/",
-   "image": "https://www.irishtimes.com/resizer/v2/CYVMQZQUYKTEKU3UF6M4Q7LG7I.jpg?smart=true&auth=35d60c8222d158d6996e2686bbaeceecd7c0a1e75fa611e87e0d90c1e16bd1a0&width=1200&height=630"
+   "article_url": "https://talksport.com/golf/4748347/rory-mcilroy-tiger-woods-comeback/",
+   "image": "https://talksport.com/wp-content/uploads/2026/12/tiger-woods-jupiter-links-golf-1127502792.jpg?strip=all&quality=100&w=1920&h=1080&crop=1"
+  },
+  {
+   "follow_id": "ubb",
+   "title": "Toulon privé de Lewis Ludlam et David Ribbans face à Bordeaux-Bègles en Top 14 dimanche soir",
+   "source": "L'Équipe",
+   "site": "https://www.lequipe.fr",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUVVxT2d5MmRvc1ZRX25oblJYbE11MS1tcU9CWWhsMWY2SklXUDNEaktrRk1mRkpNSnozNjFqRFktaXBNcHFzTWlfU0RBLXNud004dDVHSzdVaklmckdUQ1NlaHVUNnpBQUpDS0g1WTlvX0lWVl9yMEtBYmpzMGUtVUJMdkdfRmoxNC10RHVIYWNHdEVHdUNNQmtjdUUxZmpPMmNYVWpRZVU2Mk1ucXVoSnVvdFJnVkRnbVdkM1VlMk5OWUZCR1R6TWdB?oc=5",
+   "published_at": "2026-12-04T16:26:15+00:00",
+   "lang": "fr",
+   "img_tried": true,
+   "article_url": "https://www.lequipe.fr/Rugby/Actualites/Toulon-prive-de-lewis-ludlam-et-david-ribbans-face-a-bordeaux-begles-dimanche-soir/1748476",
+   "image": null
   },
   {
    "follow_id": "newcastle",
-   "title": "Newcastle United news: Nikos Dabizas recalls 'pure joy' winner in 2002 Tyne-Wear derby",
+   "title": "Matthias Jaissle press conference: Newcastle vs Sunderland",
    "source": "BBC",
    "site": "https://www.bbc.com",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MV1FnMVdwaDJmenp0emNOblpLamxRQWprbk96TWt1UUh5djRnMUpJOUVFVThmR1FIUDRZZVdHRm9NYkp0QWtUbE1iYXB6TGo3cEFjSXBLTjVZYW94ejhaODlOQ09nRjNW?oc=5",
-   "published_at": "2026-12-04T09:26:02+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04X3pQbzBoM0lqazE2MDkzYlM2OXNfNnE1eExjWmJLQTRIclcyODVnZVgxUURfYUVVaW9FMDVHVFV2SGY0MmpZc094Q1FZMkJlZEdZOHNFdndvNmJ3MjNOemZ0d3BLekkw?oc=5",
+   "published_at": "2026-12-04T16:01:45+00:00",
    "lang": "en",
    "img_tried": true,
-   "article_url": "https://www.bbc.com/sport/football/articles/cq143v0v8lpgo",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/cb46/live/c7e02440-eda8-11f1-8bcf-db2bf2d90500.jpg"
+   "article_url": "https://www.bbc.com/sport/football/articles/c8r4gk74z0gko",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0cb1/live/3a4f25d0-c0c2-11f1-babe-4199b0e7ccea.jpg"
   },
   {
    "follow_id": "newcastle",
-   "title": "Newcastle supporters group makes special St James' Park request to fans ahead of Tyne-Wear derby",
-   "source": "Football Ground Guide",
-   "site": "https://footballgroundguide.com",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRjJheEVBc1N4RkE2RjA1all3TjVEREhtUFlkSW9GUld0anBQdW9sMWE4dHFSbU1LeU1faFJaZ0FrXzRoVXRlV3dXR3dmdUs5YlpFejZZQ0NFS1pldGplckN4bnM1bTdia1V2d0ZuRWhiMXd0SUgxRVd6a1FkZnhCbENIMDdTNFpxc1NIRGE3UnZJVjktMDJybTF3ck9BbXZEcVduMjRWbERvbFlyUmRKQVA5bWNzOGEzUElLX0Z3dlRpbXQ1SDlYa29uVVRYTS1hRUdB?oc=5",
-   "published_at": "2026-12-04T09:22:55+00:00",
+   "title": "Newcastle’s January Transfer Targets Identified as Magpies Eye Attacking Help",
+   "source": "SB Nation",
+   "site": "https://cominghomenewcastle.sbnation.com",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWTlpOGhCbDB4d013RzN0dW4xZ0kzbFpCS3prT3o1RmljVWZNdFFUQ2IxRnJ3R3c1c2hnZS1lUnJoWHBpa1pJVDJzU2N2b1E0Z0x5MlBJNkZJTmdEeWZ4Z0Y5WHJYTEc4MHVEMWNVMWVhVEI4bnB0NU5uRjl4eDJYQmxOaXZpckpjSm1lOTRYVFZXZEhRb28tU3RYX1lrNUVlamVzTFQ3R3oySTBNNjN5NFU3enF6ZEY5SVEteG5sakJLODU4UEhqeHJMcEVFQVBDTGRVRFgzSHVTS3VieHJESkRwZ2FqOHZwbTJIU0ZkN0NTTzg?oc=5",
+   "published_at": "2026-12-04T16:00:00+00:00",
    "lang": "en",
    "img_tried": true,
-   "article_url": "https://footballgroundguide.com/news/newcastle-supporters-group-makes-special-st-james-park-request-to-fans-ahead-of-tyne-wear-derby.html",
-   "image": "https://footballgroundguide.com/thumbor/ThfkWrdoAGN0pR24kfOF5UMpVzc=/1024x683/smart/filters:format(webp)/https%3A%2F%2Fmedia.footballgroundguide.com%2Fmain%2F2026%2F12%2Fimago1074766386h.jpg"
+   "article_url": "https://cominghomenewcastle.sbnation.com/newcastle-united-transfer-news-rumors/27115/newcastles-january-transfer-targets-identified-as-magpies-eye-attacking-help",
+   "image": "https://platform.cominghomenewcastle.sbnation.com/wp-content/uploads/sites/66/2026/11/gettyimages-2305515483.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
   },
   {
    "follow_id": "mcilroy",
-   "title": "McIlroy plotting weekend charge at Kingston Heath",
-   "source": "Irish Golfer Magazine",
-   "site": "https://irishgolfer.ie",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYnRPU2VOWEhoNmVJSEEzUHhzbFZnQXZtanlyY3hieG5MeUx3Qlkxa21na0Nyb1JvNEV3cFlPczltaFBKekFWbXZxTVM3WTBxV0l0dl83TzdLUHpfNHhUSFBzTjlWbVZKR0sxVVl5Nlo2cmRZYzNjZXhzWk9QNzczZUZzNkNfc3FIdnl3NTE1bUhnVXVUbGcwbVdvZmdSeG9pa3BF?oc=5",
-   "published_at": "2026-12-04T09:10:51+00:00",
+   "title": "McIlroy and McKibbin in the mix in Australian Open; Nolan makes cut",
+   "source": "Irish Golf Desk",
+   "site": "https://www.irishgolfdesk.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZDMtVFBSRVlDVllDVlBKbE1RQVYzRld5YWlkN3hNb2NvcnRQOWI4NjRrejVWUjZveUhFUWhHalNSaXMyYlpZbWRsSW1LVTFOeDY4eXFESkdYazFINGJvckhYSjlRRFl3LXJpc19pYWFyaTRCWExXd0UxdzZnNlVBQktKYmMyeWVRUUZManhqYmVjc1Etb2xFamVac0ZtcWtnQ0NseXdhbGR4dnVKdHJXQzIzM1VnVm45?oc=5",
+   "published_at": "2026-12-04T15:43:52+00:00",
    "lang": "en",
    "img_tried": true,
-   "article_url": "https://irishgolfer.ie/latest-golf-news/2026/12/04/mcilroy-plotting-weekend-charge-at-kingston-heath/",
-   "image": null
+   "article_url": "https://www.irishgolfdesk.com/news-files/2026/12/4/mcilroy-and-mckibbin-in-the-mix-in-australian-open-nolan-makes-cut",
+   "image": "http://static1.squarespace.com/static/52780078e4b0782c048f31cb/52992bcee4b008c3d684907f/6b12a7303bd8521d60a942f7/1796398970589/4814_2026_AusOpenMen_FRI_RP.jpg?format=1500w"
   },
   {
    "follow_id": "mcilroy",
-   "title": "Rory McIlroy responds when asked if he can still win the Australian Open despite six-shot deficit",
-   "source": "Yahoo",
-   "site": "https://uk.sports.yahoo.com",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT0xud1QwckJ6M3A4aXhZcjVVUnc0NWZ6SXlzZDgxOVNLV3pac0JKY0s4U1NZSldaSFNuTWY1a29vcjZxb0xtSGltalBpVXNkcC13am5pU3l3eUF5Tjl0enpHdE5pRUFUU3pnUnh0eGtjS2NkaG85R0JJdG1ZUDJrSjNLblhJNklD?oc=5",
-   "published_at": "2026-12-04T09:06:01+00:00",
+   "title": "Rory McIlroy breaks silence on Tiger Woods return at Hero World Challenge",
+   "source": "Golfmagic",
+   "site": "https://www.golfmagic.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORWktSVdpOE8zYmdZZEg5ZlRBM0Z0aXpfQVBPQ2VsY3J4cVJwS2xYUlhaU2Z4dUx6anRsRm5uZlg1b2wwaW5iMUd5U0tKeVRLMmhqMUdvNlpZdllRU2xZSUdyOHBWSmNRaVZPUEJUV3RteHdmVDdJR3ZZdnVHZndrc1N1eHEwNnRkNjZLZjdjX2E4Z0xVNWhZYURsdGx1U2xGa2Y4MWRyN1JXLXZzN3BmN1Rn?oc=5",
+   "published_at": "2026-12-04T15:09:13+00:00",
    "lang": "en",
    "img_tried": true,
-   "article_url": "https://uk.sports.yahoo.com/news/rory-mcilroy-responds-asked-still-090601289.html",
-   "image": "https://s.yimg.com/lo/mysterio/api/0da262281bc522584d10d14f195ad55e061129b684c5fa2674b4dfb2c66e561b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhitc_articles_832%2Ffa8818cce5f75bf595a95b6d58b12220.jpg"
+   "article_url": "https://www.golfmagic.com/tour/dp-world-tour/rory-mcilroy-breaks-silence-tiger-woods-return-hero-world-challenge",
+   "image": "https://www.golfmagic.com/sites/default/files/2026-10/rory-mcilroy-2134.jpg?width=1600&aspect_ratio=16:9"
   },
   {
    "follow_id": "mcilroy",
-   "title": "Rory McIlroy tries to work out of trouble on final hole in Australia",
+   "title": "Rory McIlroy overcomes double bogey to card 69 in Melbourne",
    "source": "Golf Channel",
    "site": "https://www.golfchannel.com",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2ZEcDZIYzJsNWdrWHZrcW9qNnd5Q0FYZ0dmTmtpcmZzSTJraU83SFBzenk2VmZOWVFBRk1pRDlRMnZsWEF4ZDBSYzZzaFpzbmtlR3ZVTHVBRnladjJmSmNzZFlpcmRNWi1NS1BlWUhrdjBWYXEwaXFOYlBURW1iWHNJV1VEMVJoRTVDODFpOXJsa1Z2Ry1RbmZjRm9SZUFQY3ZUUHBsanhvUTF3SXFEYjctc0F3ZHM?oc=5",
-   "published_at": "2026-12-04T09:05:40+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbmhGX09FYTloc3VJNE5BOVh0NUZiNEIyMUUzaFZiYk5Zay1qOVNyNGhGSFJ1eERtY1d1SFRNUTlhaFVyWmpVMDhBcmVrWjI3SGo0YnZzbmJUNlNhcl9oWTY2TlNTaEFkbWNJY2h6b0VQR3dSeHBjb3JmeWRKX3YtMG9NbVBqMElEbXFYZEJ6b2Vhd2x2aTNYRVNNd3M4SFNJMG5lMGpTUXl4cm8?oc=5",
+   "published_at": "2026-12-04T14:49:42+00:00",
    "lang": "en",
    "img_tried": true,
-   "article_url": "https://www.golfchannel.com/watch/dp-world-tour/rory-mcilroy-tries-to-work-out-of-trouble-on-final-hole-in-australia",
-   "image": "https://assets.golfchannel.com/dims4/default/29be1d9/2147483647/strip/true/crop/5719x3217+0+298/resize/1440x810!/quality/90/?url=https%3A%2F%2Fversant-production-golfchannel.s3.us-east-1.amazonaws.com%2Fbrightspot%2F35%2F80%2Fb1b22d094f299f063bf4f8df98a3%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F2307942402"
+   "article_url": "https://www.golfchannel.com/watch/dp-world-tour/rory-mcilroy-overcomes-double-bogey-to-card-69-in-melbourne",
+   "image": "https://assets.golfchannel.com/dims4/default/080e622/2147483647/strip/true/crop/6400x3600+0+334/resize/1440x810!/quality/90/?url=https%3A%2F%2Fversant-production-golfchannel.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7c%2F22%2Fae881ca047f7aaf73faf38a4cf4a%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F2308182034"
+  },
+  {
+   "follow_id": "ubb",
+   "title": "Rugby – Top 14 : Toulouse, Pau, Bordeaux-Bègles, tiercé déjà gagnant ?",
+   "source": "sportmag",
+   "site": "https://www.sportmag.fr",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQXzZocHYzNDdkajRCQjVjQ3RJVjBoSlU2TXU0S1dFeW84Ul9BdjQyZGJNVlBxbDlkbnpRbURCSnduTGZfV0ZOTFEwSUxaSVFfMjZXY0wybWJzcGxSTGRrS254UmxURE5jX0pLck1VSVF3SE1EYmw4T3p4ODZtVlJ6UjliejEtVERZd0UtQ0NQZ9IBoAJBVV95cUxNMWdHTDlXay1maG9UQ21rT3EyOVJ4bE82VGZ0UFdGYUlPTW12U3FNYzlhMnExdVJETnRhdE50SGUwRVY1eTZnRkRnU2RuN05kQlN2NE9NR0lHWHRhSDFPSDI1OHlGbU9mVXBmY0xfeXEzd2pEWnZKR0Z3UHp4RF9fbW9CTXRzYXZiWXh6MklYQ01wcWJaR0VPbmRsS3I4ejZsU29UMnhyZGJjVGtmbnFpNWZsSzNldS1kMHRBejBjcHdUZ0pQb0NLT3laUjY2aHJ4ZkRjcWpRaGl2ZGg1SjBRa2ZOSXZfM2picm1jRnAwcFE2ZmFIdnZWSE1YUGFKR0NrTFY1bjN2SjRoZ1gwTVNiVjBKWDZ5OXY3cW9EaHhjV2o?oc=5",
+   "published_at": "2026-12-04T14:32:18+00:00",
+   "lang": "fr",
+   "img_tried": true,
+   "article_url": "https://www.sportmag.fr/rugby-top-14-toulouse-pau-bordeaux-begles-tierce-deja-gagnant/",
+   "image": "https://www.sportmag.fr/wp-content/uploads/2026/12/ICONSPORT_378097_0147.jpg"
+  },
+  {
+   "follow_id": "mcilroy",
+   "title": "Rory McIlroy full of optimism after improved second round at Australian Open",
+   "source": "The Irish News",
+   "site": "https://www.irishnews.com",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcFdlUk1Zbm1iUlc2MEhoanhBQ3NjelFFblpIYkZqSzNuamNLMkdtdDhDRW1qaU94dGJnMXF4dFc0TkFOcGItNThVaUtDVkVlUkdnenJRelprNTRfcGxBTk1xeC1DWTBVVVQxSlY0ZUdiemdBYmsxdjItR2tMTFFHUldhLVBFUHItdm9xc3U2WG5UbnNsdlZxSjVSaWd0Yk0tdXRSallvTnlfanBuTHB6VjdZeEo1N1ZnR1VaT2U0UmVuMVRxWkpIX1VoOVF0eVYxQm90LS1RZzc?oc=5",
+   "published_at": "2026-12-04T14:09:58+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://www.irishnews.com/sport/golf/rory-mcilroy-full-of-optimism-after-improved-second-round-at-australian-open-EMITC537MRCIPIQXESM4I76KVQ/",
+   "image": "https://www.irishnews.com/resizer/v2/5ATF4E2DTRAIJJSQ4XPM4AOGUE.jpg?smart=true&auth=b4c6210ee5ec4cbfa4ccf4fe9ef02f12ea182f4c989b20ef5b69cabda860fb54&width=1200&height=630"
+  },
+  {
+   "follow_id": "mcilroy",
+   "title": "Rory McIlroy's drive off the 16th tee at the Aussie Open is something to behold",
+   "source": "Yahoo Sports",
+   "site": "https://sports.yahoo.com",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNWZhZ1IxR1BGNW1adXVTQXBiN0FZV19MWVhWaWhBbHVCNXNNTHJMWUxyaHM5SjE5YnNmcWR6eVM4cDlJMHFFSS1pQWZaUUstMFd6QU5yNDMwLVZaTG1RWnVETjZ2VVYyQ1Vjc0dsc0VEREY1N0tYNmV1T3p4V2VvUlV2djk3c3NmMU9j?oc=5",
+   "published_at": "2026-12-04T14:07:51+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://sports.yahoo.com/general/videos/rory-mcilroys-drive-off-16th-140751733.html",
+   "image": "https://s.yimg.com/lo/mysterio/api/4291a2c4a2754fd68abf73f2b446abd5ed04c9d5ec0b8ccd38a3c7b122b881b3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgolf_channel_versant_464%2Fd73c7d708832db02dac4af2685129f0d.jpg"
   },
   {
    "follow_id": "england-cricket",
-   "title": "BREAKING: Proteas set to unleash 20-year-old Lhu-andre Pretorius in bumper England Tests",
-   "source": "IOL",
-   "site": "https://iol.co.za",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT1NuN3Z3cjBMMFBJY01LUXpGMjZqR05sS0pFMmttSS1GM1BKWWZJOFdweWR5M0Rnb1pfc0xOeXVvSDVsUzFJM2I4Z0NuWXFTMXFlVDE3RGdGRFRlcVM2T0RodW1sMklsWkZCSVB4bVhQb3UyY3QxWVhNdTZiSTlyMGxUT0s5SGtfSy1qQ3loOFNoTGVjcVJ4TVJ6MFAtRWlVR2pvSXRMNkc0TS1WNlpCUldZbjdfNFp3ZERpOGN4OG1ZZm03aGZHX1ZfWE15MTl6WXRIa2Nn?oc=5",
-   "published_at": "2026-12-04T09:03:07+00:00",
+   "title": "Pakistan well prepared for England series: Farhan Yousaf",
+   "source": "| Associated Press Of Pakistan",
+   "site": "https://www.app.com.pk",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVRsVkVWM1RUdDhQRnRxb1Zvbm42TW1CZXBGZTF5cHNuM2lwOEVOenpnRE5fVkVyTDNGbGM1dWZDeWNlT2pudGs1OHFLdGJCdFFrWjRqQ2dJTGNZeFh4VW9aMmZfWTNVNlFxSlZDdFVvWDJTZjNqbTJpbFB6dXhMQU5Ta042b0lhdWxVOWhhVQ?oc=5",
+   "published_at": "2026-12-04T13:12:26+00:00",
    "lang": "en",
    "img_tried": true,
-   "article_url": "https://iol.co.za/sport/cricket/proteas/2026-12-04-breaking-proteas-set-to-unleash-20-year-old-lhu-andre-pretorius-in-bumper-england-tests/",
-   "image": "https://iol-prod.appspot.com/image/a6ff2aaf6210b3e2e5c0fdab3cf45eb29fd4d09e/640/jpeg"
+   "article_url": "https://www.app.com.pk/sports/pakistan-well-prepared-for-england-series-farhan-yousaf/",
+   "image": "https://www.app.com.pk/wp-content/uploads/2026/11/APP30-131126Rawalpindi.jpg"
+  },
+  {
+   "follow_id": "england-cricket",
+   "title": "Ben Stokes hails Proteas as 'best team in the world' ahead of England Test series",
+   "source": "IOL",
+   "site": "https://iol.co.za",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZVpnd2k3X3Q5Q29LYlY3Ym1JeEFlbTNlWVg5aFlJLXV2cE5uTzFCLWNQNDU4QW95eXNUaDUwT3ZJSGNJUWxjZkhjUXI4a044R1RybE0xTlVabkxvNng5WlNrMXNwNU5uQXk2U0xVSUNOeFk1UVdLWWw5cmt4S2UyTUZjanhTQmVUS3V5SnpBSjJXc2ZLdk03aV8ydHhBdHR5b3huWXFJNEhBSlhTSXRwZ2pNVkRCaFhVc1NJazVfS3U?oc=5",
+   "published_at": "2026-12-04T12:52:27+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://iol.co.za/sport/cricket/2026-12-04-ben-stokes-hails-proteas-as-best-team-in-the-world-ahead-of-england-test-series/",
+   "image": "https://iol-prod.appspot.com/image/d68148da879ca4daf92589d0d6cda06509aa4b5c/1000/jpeg"
+  },
+  {
+   "follow_id": "england-cricket",
+   "title": "South Africa Pick Lhuan-Dre Pretorius In Test Squad For England Series",
+   "source": "NDTV Sports",
+   "site": "https://sports.ndtv.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNER5akU0QURud0RaeXVZSlUtU1BnOFFONmFxbXBFdU9aeGVyek9WSGxuSmZMb1AtQU1tWDlJOU93Z09Ial9HT2xlX1pza0NNYm1HUmQyeThQQ0V0TVZkMVYzT0ZuMWRBX0FiZnowVlozOFlPVUhISy1OR3ZRMUlYeW10UGxwX0xORU84LXRDUFY2TFZJLWExaGMzYkxVaHNVbzAtY1RSeWg4SVpZYk04eg?oc=5",
+   "published_at": "2026-12-04T11:41:52+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://sports.ndtv.com/cricket/south-africa-pick-lhuan-dre-pretorius-in-test-squad-for-england-series-12417249",
+   "image": null
+  },
+  {
+   "follow_id": "bath",
+   "title": "Witchmark and Bath Rugby debut RTD Gin and Tonic",
+   "source": "Retail Times",
+   "site": "https://retailtimes.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMzJTOFNyaFkwaERzRnFQM0o5cVFrdVV2bllNd0puV1VZVDlaaW1vNTJpa3FURmc5ZUUxMkYxM2pUMjhZTVJ5MVR3emxqc2ZNT3ZrcTVXM3N4NkRZYVVWNmcwZnE3NWNVS2ZuWHJtS01acDNUamJkaGd0ZkZOS19IYw?oc=5",
+   "published_at": "2026-12-04T11:30:56+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://retailtimes.co.uk/witchmark-and-bath-rugby-debut-rtd-gin-and-tonic/",
+   "image": "https://retailtimes.co.uk/wp-content/uploads/2026/12/unnamed-16.png"
+  },
+  {
+   "follow_id": "mcilroy",
+   "title": "Rory McIlroy is six strokes behind the leader after two rounds of the Australian Open",
+   "source": "The Augusta Press",
+   "site": "https://theaugustapress.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcVRvTUhSZDhaWndTZkFvV2EtUUhZYnRzQ012MGJ0RGFqenZmeTQ4dnZSRWJpV21RUEw0cVpLWTVEem9idDdWNVZpSl8xVTNidkQ2ZHBOYWlRVEdwTHFUZ0lWOHBkNFROWVY2QVNUZ21Ud3hLeDFuTFFyVldDcnAyX3FUQnh0TzZhLXgtU1B3eU5zRmNPZDdtYTJINndPa0Y3YWk0QVJaZ0w1dXU5TUd0UGxlYms?oc=5",
+   "published_at": "2026-12-04T11:25:56+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://theaugustapress.com/rory-mcilroy-is-six-strokes-behind-the-leader-after-two-rounds-of-the-australian-open/",
+   "image": "https://media.theaugustapress.com/uploads/2026/12/Screenshot-2026-12-04-at-6.10.17-AM-1024x683.png"
+  },
+  {
+   "follow_id": "ubb",
+   "title": "Union Bordeaux-Bègles : 18 ans, 2,03 m et 122 kg... L’UBB mise sur l’avenir en signant un colosse sud-africain très convoité",
+   "source": "Sud Ouest",
+   "site": "https://www.sudouest.fr",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObzRZTWhjUW15MDZLVmktM2VDc3dSaHA5bGRSR24wM0xIdHNEdFQ1TDlXckdqUzQ1MkY1Y24tN2ZrdzlTdDQ2MGFVbFBweFgxNlNEQk53WDY0RTQxaHMwZ0RYVGdyTXZqaHJxSlFXNVBacUpHRVBHZFY4VDlMdG1INHNlbHNsdTlrS3hWa1RmbXNHenZHeWo1Yy1kUzItU0lKVHh5UmtzdzJOQ1kwMVdMZnc0NXkwVERjaDA3OGVUUnpEVmZaZW9QQWg2OEFFRDVaYjlwXzc3WkRfY2F1cXk0QVFsWmw?oc=5",
+   "published_at": "2026-12-04T11:00:00+00:00",
+   "lang": "fr",
+   "img_tried": true,
+   "article_url": "https://www.sudouest.fr/sport/rugby/bordeaux-begles/l-ubb-mise-sur-l-avenir-en-signant-un-colosse-sud-africain-de-18-ans-2-03-m-et-122-kg-31778638.php",
+   "image": "https://media.sudouest.fr/31778638/1200x-1/clipboard01-1000.jpg"
+  },
+  {
+   "follow_id": "england-cricket",
+   "title": "SA recall Pretorius, Bedingham for England Tests; Bavuma, Ngidi also back",
+   "source": "ESPN",
+   "site": "https://www.espn.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYkZieUVDcXVGMnFDMDk1QUt1M2xLN2RaZGZTSzlOOV96MDF5VUpPZEF6ckFuTmI1QjV3N2IwYkNjN3RxTkpnOGlOd0VMb2pMTVA2VW5fcGszWVdQNDNjSl8taFNfMkxsOWIzTnJHWXRyQ3NhNzFpbXhldWQwbXZHZjI5aVB1dnFVaEZLUmtkM2Zqd0xCVHNUQXZncXMweUFaSi0yRHFZQU9qS3Q4TnV6Z0lReXU2a3B6ZDY3VmFfX015MVJOb19JM1hIcTh6ZXNxU243MmE3eHNxYktJWENtQ1F6RHU5SmpFOWtGVkNLT0Q?oc=5",
+   "published_at": "2026-12-04T10:34:00+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://www.espn.co.uk/cricket/story/_/id/50682802/south-africa-recall-lhuan-dre-pretorius-david-bedingham-england-tests-matthew-breetzke-play-bangladesh-t20is",
+   "image": null
+  },
+  {
+   "follow_id": "mcilroy",
+   "title": "‘I played with a little bit more freedom today’ – Rory McIlroy shoots 69 to lurk just six shots off Melbourne lead",
+   "source": "Irish Independent",
+   "site": "https://www.independent.ie",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOc3RITFd3ZTRwX3Vnc0dVejhLMUF2UGpiTDVKRVNrNUFzYk82RDVCMl9CaG5lYzJvN25fSkh1ZmRRQmJ4TDlkZzdpaUcwZ3R0ajdYR0xzUWJSaDEyVUVFLUVvTGFFdVpDNjc2SXp6d2xLNVA3Q2UwRkZieXVfTDBWbVRnQmVfSDhQUGRZY0h1U2JlekNJVzY1R2d6UVd2SVBvYVAwc095ZW1oSXR3R3ljcHlaOEpGOTRlMk9QMFkwS2VfSFdWdVlpX01qWnh2ZDdsZERWaWFMaXc3UHlYZGUtT3JFTWstemRkYk1XMGNsMkFqbXFGMXhUNw?oc=5",
+   "published_at": "2026-12-04T10:04:00+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://www.independent.ie/sport/golf/i-played-with-a-little-bit-more-freedom-today-rory-mcilroy-shoots-69-to-lurk-just-six-shots-off-melbourne-lead/a/165539312.html",
+   "image": null
+  },
+  {
+   "follow_id": "england-cricket",
+   "title": "Brendon McCullum hails England's Australia double, wishes successor Fleming the best for South Africa Tests | Cricket",
+   "source": "Hindustan Times",
+   "site": "https://www.hindustantimes.com",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOcjVJWUZOeE5EM0pPdW95WVY3X2N4NDY5aUdQMTZrdDc2LUhrWXppd2tXVUxqeUNhT1FCMjBCRDVrbTRfajltUW5jOHVOeF9QMkdLSDBwbHdhRDUzYkhWX0o3SVIxdjNtOUlYeHVOc3h4QWRRc3lvYllIcHB4eTBnVlZtOTlxX3h5aVNPa1djck94MnBaV3VyX1ItcFhLcHpTLTJwd0FST3pIcGhPZlJiaW1SQlVxb1hBMFZXQzVjMTJuMHBTcmFUWElkbGVqek1hcDR5Sy0xNVRac0dkVENoZXRCdUtYaVNJMHZzOG8tSVhVN0s2dUhYM1pyeW54UdIB_gFBVV95cUxOcjVJWUZOeE5EM0pPdW95WVY3X2N4NDY5aUdQMTZrdDc2LUhrWXppd2tXVUxqeUNhT1FCMjBCRDVrbTRfajltUW5jOHVOeF9QMkdLSDBwbHdhRDUzYkhWX0o3SVIxdjNtOUlYeHVOc3h4QWRRc3lvYllIcHB4eTBnVlZtOTlxX3h5aVNPa1djck94MnBaV3VyX1ItcFhLcHpTLTJwd0FST3pIcGhPZlJiaW1SQlVxb1hBMFZXQzVjMTJuMHBTcmFUWElkbGVqek1hcDR5Sy0xNVRac0dkVENoZXRCdUtYaVNJMHZzOG8tSVhVN0s2dUhYM1pyeW54UQ?oc=5",
+   "published_at": "2026-12-04T09:51:18+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://www.hindustantimes.com/cricket/brendon-mccullum-hails-englands-australia-double-wishes-successor-fleming-the-best-for-south-africa-tests-101796375388074-amp.html",
+   "image": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/England-Sri-Lanka-Cricket-5_1796375477018_JKlD_1796375486893_jPRQ_ba200104-e1fb-440a-adfb-d69f58160f51_ePVP.jpg"
+  },
+  {
+   "follow_id": "england-cricket",
+   "title": "Tribe aiming for more England games after debut",
+   "source": "Yahoo",
+   "site": "https://ca.sports.yahoo.com",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0ZJemRkUEQ3anl4OWVJY2k2dHBYUDhRVGc3bE9YZHRvcVRjalFpR2xYWDVUcDBrOWRiNXRWbnRMZ2FmcjU0Zk5FajZVaVUwbndaZjBnei00R1A4MEJReTNteHRNa0JGUHFaUmtZd3B1ZllSR1RrRTZXZGZJTDhyQVhZS2J6QQ?oc=5",
+   "published_at": "2026-12-04T09:00:42+00:00",
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://ca.sports.yahoo.com/news/tribe-aiming-more-england-games-084302148.html",
+   "image": "https://s.yimg.com/lo/mysterio/api/ecce1261e0e3eddba00b78a10b73b6df486e6f059a11783ee7fe329fb51163ce/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fb276d2e4bdd89857ac8177cfd1477207.jpg"
   },
   {
    "follow_id": "england-cricket",
@@ -208,9 +508,21 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOHZjNUgyOEdDbC01TUpQWnJRVkt2cUIzREpMUDA1UTdNMzRzMWF3X25KeXEydjdjNWJHN1NsQ3ZBNm1fSHF6Yy12ejE1c3hKQndJWGdCcFRuMmlNNjBhLVkwVVNfZUJ0Nnk4SkpMMHBKX292VWc4Q1hZRnRyZGdBVjQ2YTZlSWQtT2RWOHJOLXo4MS1MTlVFbmhDOERBTzZQM1dqSXJPbw?oc=5",
    "published_at": "2026-12-04T09:00:00+00:00",
    "lang": "en",
-   "img_tried": true,
    "article_url": "https://www.independent.co.uk/sport/cricket/south-africa-cricket-squad-pretorius-bedingham-b3096690.html",
-   "image": "https://static.independent.co.uk/2026/12/04/08/2301773166..?trim=97,0,136,0&width=1200&height=800&crop=1200:800"
+   "image": "https://static.independent.co.uk/2026/12/04/08/2301773166..?trim=97,0,136,0&width=1200&height=800&crop=1200:800",
+   "img_tried": true
+  },
+  {
+   "follow_id": "england-cricket",
+   "title": "Ben Stokes keen to watch England against 'best team in the world' South Africa",
+   "source": "SABC Sport",
+   "site": "https://www.sabcsport.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTFJ2N191cl9YNGRhN3Y1a1Zrb2VHQ1Q2UndmcTRHOVlBU1IxNFNoaHhNSGlBcXgtX0F3dmdnS25FV3BNd0VFalQ2MEk2b3RYZUQxOTN3bUxYb3BjX2pxbTN3Nm5HNFd0RG5LeHVRZnlHS3pRYXh3OWZPd1k1NGxaMmRLbFI2UU12VHA1b3JlQnZsNTlzUXRYWFNQaFJTRUwyWnNjMjlNU1dCMHpHQUJ2WVZpemozZw?oc=5",
+   "published_at": "2026-12-04T08:54:28+00:00",
+   "lang": "en",
+   "article_url": "https://www.sabcsport.com/cricket/news/ben-stokes-keen-to-watch-england-against-best-team-in-the-world-south-africa",
+   "image": "https://cms.sabcsport.com/storage/images/ben-stokes-in-training16_1600x900.webp",
+   "img_tried": true
   },
   {
    "follow_id": "england-cricket",
@@ -220,117 +532,21 @@
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV3dqTi13aUJUQmxudE9WOFo4NWk3S0txd09EdHRCN25ScTdVTjF3eENkckZTX2ktRVFYaVppTm1NUnoyRHFLMDNJOEtnZHhfdmM0b0RiOEVkT2tNUXg2WVVRZ1VWc0lZNlp0MF9vSmVxeTRDNGxTYzdnU1FienZ6c0hPcGY1bi1PWmNmaGRDZHRrUkRhSVhNcWhKUkVYWUhkV2FiR1B1N1BxNXFrZVozd2tDV3RUWDJYZTFYSnIxa05KckhUNlRnUFhucHE0UQ?oc=5",
    "published_at": "2026-12-04T08:54:09+00:00",
    "lang": "en",
-   "img_tried": true,
    "article_url": "https://www.sportscapemagazine.com/blog/could-talk-about-cricket-former-england-skipper-demands-end-to-sandpapergate-storm-ben-stokes",
-   "image": "https://www.sportscapemagazine.com/_next/image?url=https%3A%2F%2Fcpbmehsalmelyeloaejn.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fpost-media%2Fadway%2520chakraborty%2F1796365811868-7e50z7.jpg&w=1200&q=75"
+   "image": "https://www.sportscapemagazine.com/_next/image?url=https%3A%2F%2Fcpbmehsalmelyeloaejn.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fpost-media%2Fadway%2520chakraborty%2F1796365811868-7e50z7.jpg&w=1200&q=75",
+   "img_tried": true
   },
   {
    "follow_id": "england-cricket",
-   "title": "Ben Stokes keen to watch England against 'best team in the world' South Africa",
-   "source": "SABC Sport",
-   "site": "https://www.sabcsport.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTFJ2N191cl9YNGRhN3Y1a1Zrb2VHQ1Q2UndmcTRHOVlBU1IxNFNoaHhNSGlBcXgtX0F3dmdnS25FV3BNd0VFalQ2MEk2b3RYZUQxOTN3bUxYb3BjX2pxbTN3Nm5HNFd0RG5LeHVRZnlHS3pRYXh3OWZPd1k1NGxaMmRLbFI2UU12VHA1b3JlQnZsNTlzUXRYWFNQaFJTRUwyWnNjMjlNU1dCMHpHQUJ2WVZpemozZw?oc=5",
-   "published_at": "2026-12-04T08:48:45+00:00",
+   "title": "BREAKING: Proteas set to unleash 20-year-old Lhu-andre Pretorius in bumper England Tests",
+   "source": "IOL",
+   "site": "https://iol.co.za",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT1NuN3Z3cjBMMFBJY01LUXpGMjZqR05sS0pFMmttSS1GM1BKWWZJOFdweWR5M0Rnb1pfc0xOeXVvSDVsUzFJM2I4Z0NuWXFTMXFlVDE3RGdGRFRlcVM2T0RodW1sMklsWkZCSVB4bVhQb3UyY3QxWVhNdTZiSTlyMGxUT0s5SGtfSy1qQ3loOFNoTGVjcVJ4TVJ6MFAtRWlVR2pvSXRMNkc0TS1WNlpCUldZbjdfNFp3ZERpOGN4OG1ZZm03aGZHX1ZfWE15MTl6WXRIa2Nn?oc=5",
+   "published_at": "2026-12-04T08:47:22+00:00",
    "lang": "en",
-   "img_tried": true,
-   "article_url": "https://www.sabcsport.com/cricket/news/ben-stokes-keen-to-watch-england-against-best-team-in-the-world-south-africa",
-   "image": "https://cms.sabcsport.com/storage/images/ben-stokes-in-training16_1600x900.webp"
-  },
-  {
-   "follow_id": "mcilroy",
-   "title": "Rory McIlroy full of optimism after improved second round at Australian Open",
-   "source": "Irish Independent",
-   "site": "https://www.independent.ie",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORVpaVEZUNExOX0c1RzRMRzd1Y0loM1NKZGhBaVpoZVI2eUxScDJyN2t2Z1ZibEduZ1lTczdNVmphMldiUE5QbFZfUFk1M2tfZ193Ykd4aGUzcE9laXJQczk1UVRmZ21qVDdaZEtfLWRtOWZUS04waWNLNFprb1RQSTdvem1NVGxRd2x5NW8xSDl1TTFSbVFKQk9Sc2p4VUFxQkR4RWFyNmNfNzRyNVA2Y0xsemJmQm54SWVXQW9LdGpORFVRb296YVdYUQ?oc=5",
-   "published_at": "2026-12-04T08:45:36+00:00",
-   "lang": "en",
-   "img_tried": true,
-   "article_url": "https://www.independent.ie/sport/golf/rory-mcilroy-full-of-optimism-after-improved-second-round-at-australian-open/a/165534139.html",
-   "image": null
-  },
-  {
-   "follow_id": "england-cricket",
-   "title": "Tribe aiming for more England games after debut",
-   "source": "BBC",
-   "site": "https://www.bbc.com",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yT2NVRS1uUERFOFVqVkVmdDQ0Mkc5NElWQURiY3Z1cElaVmVyWjkzSVJQMkNNX2oxMzVrbUQ1U2Y4a2lsdWVpVWdvS0pGY1pfMHBLWVE0TTF4WGRMZ1JlSXlVRm92dkU?oc=5",
-   "published_at": "2026-12-04T08:42:57+00:00",
-   "lang": "en",
-   "img_tried": true,
-   "article_url": "https://www.bbc.com/sport/cricket/articles/cxj05np895y8o",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1b71/live/57d4fb40-efb9-11f1-a716-1bf9cf1a0445.jpg"
-  },
-  {
-   "follow_id": "mcilroy",
-   "title": "Rory McIlroy says he played with greater 'freedom' at the Australian Open after a tough start",
-   "source": "Sky Sports",
-   "site": "https://www.skysports.com",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVF9wRm1XQkJjbW5oS1I3RW5ZYW9Ld20yQnNxMkpJZHZIYXBQSmhrZnBXd1c0bUduYXN5OEt5c1JLbDc2UFZ2MXVseXcwWWk0U1o4dUpwTmp3OVA4VFBSMEk4TDhaYXZ5MVQwNU9ZcTVVRkJOQlloenIwT0NPamQ2TVBvMHV5c19CYTdSSHRtT2hpZkliSmJZMlhnbUdBU0MxTl9mVHdzNnhvZ3J4ckRFSVFINlRsaFhyeW1wN3ZrNjhlSnlHbm95RjNVWWpVYzVQNy1PZW9RZFE5ZTRtMnUtQ0ZmOVNoTFk?oc=5",
-   "published_at": "2026-12-04T08:42:55+00:00",
-   "lang": "en",
-   "img_tried": true,
-   "article_url": "https://www.skysports.com/golf/video/13619841/rory-mcilroy-says-he-played-with-greater-freedom-on-day-two-following-a-tough-start-at-the-australian-open",
-   "image": "https://e0.365dm.com/26/12/1600x900/skysports-mcilroy-golf_7423907.jpg?20261204084155&outputformat&#x3D;webp"
-  },
-  {
-   "follow_id": "england-cricket",
-   "title": "SA recall Pretorius, Bedingham for England Tests; Breetzke to play Bangladesh T20Is",
-   "source": "ESPN",
-   "site": "https://www.espn.com.au",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTWVqdVJzWkZKcFNQb2xrMEVPQ1cya2hnNnlNa21mNG16SFRwSHpnNEROVVhialYtTDNjVk04MlR5bF94dGRxdkZmUXI0ZGVCQ1prREhSVV9MSTNpR0VfUk1FWGpwZ1NwMm5PSnd3M0FYZ283TjZnS0Y4VlZTektESW5JS0s4UG1VZUY3anpxRzNacFZ6bG1NWm0xRGZsMWFhTXFVQXh1VVJiYVU4WHBfNVNNbTZkSVZUNmFVZWhHall4VUFLUG1xLUV0ZWxJTWJjdmxOR3o4WkpibkNTeTQ3N1Zwd1NVUnZ0RjV6eVdOT0hMUQ?oc=5",
-   "published_at": "2026-12-04T08:38:21+00:00",
-   "lang": "en",
-   "img_tried": true,
-   "article_url": "https://www.espn.com.au/cricket/story/_/id/50682802/south-africa-recall-lhuan-dre-pretorius-david-bedingham-england-tests-matthew-breetzke-play-bangladesh-t20is",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fi%2Fcricket%2Fcricinfo%2F1492299_1296x729.jpg"
-  },
-  {
-   "follow_id": "mcilroy",
-   "title": "Rory McIlroy is six strokes behind the leader after two rounds of the Australian Open",
-   "source": "Click2Houston",
-   "site": "https://www.click2houston.com",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQejVCSGZWdFR6akFCalJwLS1qSW0yVDA1TURuQUg0TEJJTnpUQU1xTFo4dVdaSDNUMmlEcEhJMHFYemFnU3R4WkpqQ1oyM2lrRWhjOU14bmlrSFQ3OUc0ZDBOd2p3NE1DbFdjLW9nRXI3WmV3bmhYVktmMUgzNm40czlKZzEzRG8xOHo4M3Q1M0d0bk5Qall5eEt4Tkp2QTNrU0Z3c1dzeEJ2UUo5dzVwcHF5NnROcmE3V1lLQ1FfWHRJay1QcDdxMHM4NWs?oc=5",
-   "published_at": "2026-12-04T08:25:42+00:00",
-   "lang": "en",
-   "img_tried": true,
-   "article_url": "https://www.click2houston.com/news/2026/12/04/rory-mcilroy-is-six-strokes-behind-the-leader-after-two-rounds-of-the-australian-open/",
-   "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/JH4OXS77PZDNXB4IZW7DV4DDTU.jpg?api_key=click2houston_85fdeb57f8cd3635"
-  },
-  {
-   "follow_id": "mcilroy",
-   "title": "Double-bogey hurts McIlroy as Niemann leads at Australian Open",
-   "source": "RFI",
-   "site": "https://www.rfi.fr",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTmt4bE96X3J4Sm9rZnhnUGlUMGRJRWZNeHRWY0VtTFNUUFkydEU3S3UxMmZqWWNwSmhnSDcxTE5GNndEOXpiYkI0TkhfYVRCa0JFNDV0Um1XVENpUUNSUE1abWdKSHhxdDVxT2VxYk5IZ3EwT2J2a3dZamtRTm9fbGl2R3doWnhPTlo0R1dHQUx1Y1pTMW5tR01CZkpGb3VyQXc?oc=5",
-   "published_at": "2026-12-04T08:15:52+00:00",
-   "lang": "en",
-   "img_tried": true,
-   "article_url": "https://www.rfi.fr/en/sports/20261204-double-bogey-hurts-mcilroy-as-niemann-leads-at-australian-open",
-   "image": null
-  },
-  {
-   "follow_id": "newcastle",
-   "title": "Matthias Jaissle behind-the-scenes feelings clear on No.9 dilemma at Newcastle United",
-   "source": "NewcastleWorld",
-   "site": "https://www.newcastleworld.com",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMVQza3VHckFRam1kdThMeHFGT1NHaWRFYlBueDBfLTY1enFSNmRMZjRQVnA3eTEtbW5WS2NRMHJhcDJBQTZmUy00eHdQT0haa2FjMDJXR2pWcVdGUW1ZX2cyejBXbGFEY2ZUd0hFRWZXemVWZHA2c2pJUGdRcU5RYUVKbFNBN1o3elJTdTNXcTJWMWlSeXhjdkRiTlpvLXZYU3RvNWlzeE1hZjZBcVVIV1hsQ1RsQ3V3NXc?oc=5",
-   "published_at": "2026-12-04T08:15:00+00:00",
-   "lang": "en",
-   "img_tried": true,
-   "article_url": "https://www.newcastleworld.com/sport/football/newcastle-united/newcastle-united-transfer-news-matthias-jaissle-9435893",
-   "image": "https://www.newcastleworld.com/jpim-static/image/2026/11/30/8/33/GettyImages-2301925279.jpg?width=1200&auto=webp&quality=75&trim=0,13,9,0&crop="
-  },
-  {
-   "follow_id": "mcilroy",
-   "title": "Leishman stays in Australian Open hunt as McIlroy looks to his Masters wins",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "site": "https://www.abc.net.au",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWnBuQ0NHd0E1Z1hiU3F4WjhkOVBNNkJhTUM1SHBOdU9LNjZFRURaRUtBclZ5V0p2Q0tqbGx6ZFRXV1c0UGVrbUh6UVpPa3d4TVBjYU81UGE4Tm5iQzRteHdvRmFiQ294dmJuR1poM3A2dEpZVHRyMjBTVFRsYnFkZmlqU18tdVVaUXBXWG9hdWpaV21tNjBVOUtFcDB3SVJ1dmlDOQ?oc=5",
-   "published_at": "2026-12-04T08:01:17+00:00",
-   "lang": "en",
-   "img_tried": true,
-   "article_url": "https://www.abc.net.au/news/2026-12-04/australian-open-round-two-rory-mcilroy-kingston-heath/107460018",
-   "image": "https://live-production.wcms.abc-cdn.net.au/1ee720a82ba2dca90f6ea722e6e5ee01?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=77&width=862&height=485&imformat=generic"
+   "article_url": "https://iol.co.za/sport/cricket/proteas/2026-12-04-breaking-proteas-set-to-unleash-20-year-old-lhu-andre-pretorius-in-bumper-england-tests/",
+   "image": "https://iol-prod.appspot.com/image/a6ff2aaf6210b3e2e5c0fdab3cf45eb29fd4d09e/640/jpeg",
+   "img_tried": true
   },
   {
    "follow_id": "ubb",
@@ -340,21 +556,9 @@
    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOZEJLX3F0eU1SU0s4cW5BWksyYjlVS2R4SWpTZWlXSjlSSWhQalJSUm5JM3NSUWxQQzVBdFp0QnhQSFF3ZHhHRk9zR2JvY25kZGpaUE1FaTJmdGJGRU1iVG1WQXNMdDRTdjJCRFdMTFdYZmIxeVkyMHdQYVpZbi1Vcjdvc0phLUhEZElwbVZPdDhySVVwMUJseTRTVDExd3RDd0poX083dlFEM0NYUWJXSzlPbkdCam9iM3RTYWoyN3Vna2F6THBCYlR6MkJIYU1ld1d5SVlwNWxDNVdBTllJUno5bDZLNlk2NWg5WnRHbW1vdDFWd21JMDA4LXQ2X2cwaWY0dmhndHBtQzhBOG9r?oc=5",
    "published_at": "2026-12-04T08:00:07+00:00",
    "lang": "fr",
-   "img_tried": true,
    "article_url": "https://rugby-scapulaire.com/breves/196729-jefferson-poirot-cest-lun-des-moments-les-plus-importants-de-ma-carriere-au-meme-niveau-que-celui-de-mon-premier-titre-avec-bordeaux-begles",
-   "image": "https://rugby-scapulaire.com/wp-content/uploads/rs-social-cards/social-card-196729.png?v=b9ac4dcbee"
-  },
-  {
-   "follow_id": "newcastle",
-   "title": "Sunderland injury news: Mukiele, Xhaka & Brobbey return dates before Newcastle United",
-   "source": "Sunderland Echo",
-   "site": "https://www.sunderlandecho.com",
-   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPSUNyTmlmZXdGYVRlTFp0S0pWT3U5dW1sLVVMbU9fYWFrQXk5QTF1cTY1STRJNmVyU1VpdkJHdDJoMl94SUJmQVJrLV9zVWpUYlRlN0RjWk5JZXluUHNpcDRzQXR4MkhGeHczbnkyV3NjekJUUktsVWRkUldKVU1obVdYZnRqX2x6WEEzazVTazBsYXhTd2FnNmtwRDdocE5RZzQ4UkVWQXJPRDhVd3ZoQklfeU9OLXdBU182YkJzbTZoX045bVB4RlAtRlhMN0VyZmdlVjA1TWxqYi1FSTNtMkRHbmYtVHRuUXRXSlFEcUZuT2s4SmZ1MzVacXdVd1kySzBJZ0JLVlg4cVMxcUMzN3dvdnZhU1NPbTJFM0ZmOUZiQktfTVRHclVZcFF6UQ?oc=5",
-   "published_at": "2026-12-04T08:00:00+00:00",
-   "lang": "en",
-   "img_tried": true,
-   "article_url": "https://www.sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-nordi-mukiele-granit-xhaka-brian-brobbey-and-habib-diarra-expected-return-dates-ahead-of-newcastle-united-clash-9435363",
-   "image": "https://www.sunderlandecho.com/jpim-static/image/2026/11/19/15/37/GettyImages-2296336184.jpeg?width=1200&auto=webp&quality=75&trim=256,4,51,0&crop="
+   "image": "https://rugby-scapulaire.com/wp-content/uploads/rs-social-cards/social-card-196729.png?v=b9ac4dcbee",
+   "img_tried": true
   },
   {
    "follow_id": "bath",
@@ -362,70 +566,10 @@
    "source": "Talking Rugby Union",
    "site": "https://www.talkingrugbyunion.co.uk",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdjFTdWpwRjAtRldSLWpZeS1uUWhvWXdkVG9EWEMtWTRUbXdxV0U3eFlFVUU0VmNuTk0yd3IyNVcxMkx5RG9lQlZ4VnhtSkhZSE1laTk0YVFqWHMtRU0xQ0NOR09ZRE45VnlKbWpKNnZnRFBIQ0hWRkNIWHRCNlVhUk16RjA5WFphYy1nWG9wakhIbDBrcFR3SnVsZ1MzRUI4X2ZXd1AyaXNhd2VlYlFoN1k4Y2pNTHN2cURKYWZzUzVianM3aW9z?oc=5",
-   "published_at": "2026-12-04T07:50:56+00:00",
+   "published_at": "2026-12-04T07:52:03+00:00",
    "lang": "en",
-   "img_tried": true,
    "article_url": "https://www.talkingrugbyunion.co.uk/bucs-super-rugby-exeter-stun-loughborough-as-brunel-and-bath-maintain-title-charge/44825.htm",
-   "image": "https://www.talkingrugbyunion.co.uk/media/img/a/c/043387.jpg"
-  },
-  {
-   "follow_id": "newcastle",
-   "title": "‘Really big’ - Lewis Hall makes Manchester United claim after Newcastle United transfer approach",
-   "source": "NewcastleWorld",
-   "site": "https://www.newcastleworld.com",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPelhzQzZwTmhURjBtZlNWWWpwVWxoSzdYbTZrSE9aVjFYemFaeWt3Z2N3YjhYT0xwQXJ2NmNTaWpfY1RvM19lMUpqeHZoSWQycXhXYTl0WTlscGZQMkJXeFdzRUtJYURkMThXenlwcnBsRHVCWk8yODJGUm8yemZkUWpraEF1ZVBSUGQxWlpORHhVZEZUbVVvNjlRRkc1alVzMTFzb3VxSjlxS0hnSWdYMmJ4UVJaSFkwd01YSE12MUk3a0JCNHU4YVFn?oc=5",
-   "published_at": "2026-12-04T07:30:00+00:00",
-   "lang": "en",
-   "img_tried": true,
-   "article_url": "https://www.newcastleworld.com/sport/football/newcastle-united/lewis-hall-transfer-news-manchester-united-newcastle-united-9387300",
-   "image": "https://www.newcastleworld.com/jpim-static/image/2026/09/23/10/27/GettyImages-2296198978.jpeg?width=1200&auto=webp&quality=75&trim=0,0,0,0&crop="
-  },
-  {
-   "follow_id": "newcastle",
-   "title": "Newcastle Talking Points: Barnes Double and Derby Team News",
-   "source": "Dave.Sport",
-   "site": "https://dave.sport",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSTVaOEFOZGRLU0l5S21BdGtmeGFPb3Juek15VmdMdW5NZ1BsQU9xcXk2WmZVdFlNeU9ycGwtbVJ4RXBiNnZ1TU9YcXhYTjBuTDFmQjNTWWt6N1hKR1dSdEx1YmJaN3JBX0xQaXdSZTZOeDVSQ3h3NVhoQXZmTWY1eDJ4NWRaS0dv?oc=5",
-   "published_at": "2026-12-04T06:40:00+00:00",
-   "lang": "en",
-   "img_tried": true,
-   "article_url": "https://dave.sport/daily-talking-points/newcastle-talking-points-4-december-2026/",
-   "image": "https://dave.sport/wp-content/uploads/2026/11/st-james-park-stadium-premier-league-2026-share.jpg"
-  },
-  {
-   "follow_id": "newcastle",
-   "title": "Newcastle United vs Sunderland Premier League preview: Magpies eye Tyne-Wear Derby revenge",
-   "source": "Goal.com",
-   "site": "https://www.goal.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNW5Qb1Z6LXcwRXhzc2pVdDgxQ0IyeUFyOXlpNC05a1hoMTVRQlVUUWtkTmFkRmUzQmJ4WXd0V08xV0tmUnFqOWRPYTd5bUN5LWxUR1pUN1NkcWQ2WVNFSURtbWVUY1BXWVM4RFZvZzhIaDliN0tHSUJUM2UzSUM0QXdXRXVsSElGMVFRbzdCVXc0S2lSYVJfbHl3S3g0UWxL?oc=5",
-   "published_at": "2026-12-04T05:55:56+00:00",
-   "lang": "en",
-   "img_tried": true,
-   "article_url": "https://www.goal.com/en/news/newcastle-united-sunderland-premier-league-preview/blt9f163d95691ea20e",
-   "image": "https://assets.goal.com/images/v3/VA1_fio1OEFekGJleM2Kx_DESKTOP/image.jpg"
-  },
-  {
-   "follow_id": "newcastle",
-   "title": "Newcastle United legend surprises 90-year-old fan in Thornton-le-Dale",
-   "source": "The York Press",
-   "site": "https://www.yorkpress.co.uk",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcldQU0YxSUx3VV9RMkdlZjVrWjNZQXRuNFFDNmFVdnA5cXFZa3RDUjRTVFBNTzhvUFlnUVM2VS1MMEVscXBNdmlYME1vY2lGMC0wZGNnbjRIZWlhTE9sTmV3ZzZXM2ZoVk9CemItZjF0aXlYVWdPM2phUEVWemdSOVZieWI3RXI1bFBHdnlhaFJpcDB0SklHN25aZw?oc=5",
-   "published_at": "2026-12-04T05:00:00+00:00",
-   "lang": "en",
-   "img_tried": true,
-   "article_url": "https://www.yorkpress.co.uk/news/26786562.bob-moncur-sends-90th-birthday-message-newcastle-fan/",
-   "image": "https://www.yorkpress.co.uk/resources/images/21797369.jpg?type=og-image&xType=0&yType=140"
-  },
-  {
-   "follow_id": "england-cricket",
-   "title": "England series wins in Australia should not be sniffed at despite sandpapergate frenzy | Ali Martin",
-   "source": "The Guardian",
-   "site": "https://www.theguardian.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ1dwbFRLU2RockR5SUcyNHQ0MllzWG9tVHV4Yy0wTFNFbzFEN19JMjdpUkxVZGEzNG9jVzdkMUFGQW1rNGNzN01JRzdpMU5kNjRydGZCQkJBNEhzV2lVUTdjY3lieng0QjFQZ0Fvd3haRnhxR0RIQ2c4OGlZMF9Yd1FnZ2kyT1JJYmxrYm9qYUpGV1lOcUtZY2tfaGtyOHBVeVZVNUM0Tkg?oc=5",
-   "published_at": "2026-12-04T02:31:00+00:00",
-   "lang": "en",
-   "article_url": "https://www.theguardian.com/sport/2026/dec/03/england-series-wins-australia-odi-t20-cricket-sandpapergate",
-   "image": "https://i.guim.co.uk/img/media/c36815bbec2b432f6804e1ace6da16a6479f3091/620_0_6880_5504/master/6880.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e9b402549baba943af32ffea3e4dbb00",
+   "image": "https://www.talkingrugbyunion.co.uk/media/img/a/c/043387.jpg",
    "img_tried": true
   },
   {
@@ -436,21 +580,9 @@
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pVl9UT1Q0aUg4c1ZNTHBPdzJXX29TWW1ZRDRHX3dLODhpc0VmeG9WamZ4NE45bnA0ZnVGRHBtd1ptOGgxeUM4NFBHNWZWY3NlbHkxZWpHMXBDdWEtXzJTRnZOeWozOU5RWmtaQjR0X1RxdlVudXotcg?oc=5",
    "published_at": "2026-12-04T02:11:00+00:00",
    "lang": "en",
-   "img_tried": true,
    "article_url": "https://dave.sport/news/bath-injury-news-tuipulotu-underhill-bristol/",
-   "image": "https://dave.sport/wp-content/uploads/2026/11/bath-vs-bristol-tv-channel-share.jpg"
-  },
-  {
-   "follow_id": "england-cricket",
-   "title": "David Brown obituary: England cricketer",
-   "source": "The Times",
-   "site": "https://www.thetimes.com",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbzNBTUdnS1BERlRORnRYeXdSS3hNd185TVVYLW1QdkpRaGtESTRBTWJBU21iNlJYNWJzRXFJVVNnR2R5ZzNfNnI1a1ZNSFp4REI2OFpDRWNiS1RITFdvVDlLbkllSFdUbDJTWFNIdjVSZm1YWE14SXdVclY4NVRfQ25aQW53VllMal9OMzQxSEdMYURMektsdGVDVQ?oc=5",
-   "published_at": "2026-12-04T00:01:00+00:00",
-   "lang": "en",
-   "img_tried": true,
-   "article_url": "https://www.thetimes.com/uk/obituaries/article/david-brown-obituary-england-cricketer-jdf6f76fp",
-   "image": "https://www.thetimes.com/imageserver/image/0e1022de-03b2-47e9-9ae7-8e6851337757.jpg?strip=all&#038;format=webp&#038;crop=4950px%2C2784px%2C0px%2C695px&#038;resize=1200"
+   "image": "https://dave.sport/wp-content/uploads/2026/11/bath-vs-bristol-tv-channel-share.jpg",
+   "img_tried": true
   },
   {
    "follow_id": "macintyre",
@@ -458,7 +590,7 @@
    "source": "PGA Tour",
    "site": "https://www.pgatour.com",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWG5kR1VsaV9qUEJmMlVPS3phNUo4LW42RzRtUUJRcEJuQmpGOVFCdGlOTzh2RTlxNV9uYm5MemxtdklTTGFNLUs5ejRLZ2tTR3JnTnU3RDdUTmx6R3M0UTNGbUQ2VFRVZ3VrVkw0bXVfUnVjbkVGbUdTOXRtdjR5Q1BSYVJSNkZncTRuYTA4d3o3UjJrN2VGdG9EWV9zakVDd1NQWGhBUUpwSUE5OVA5MG1ZTGpXR3dJbUFpaVdtdGk4VE1Z?oc=5",
-   "published_at": "2026-12-03T20:52:33+00:00",
+   "published_at": "2026-12-03T20:06:10+00:00",
    "lang": "en",
    "article_url": "https://www.pgatour.com/video/competition/6409227100112/robert-macintyre-makes-foot-birdie-putt-on-no--at-hero-world-challenge",
    "image": "https://res.cloudinary.com/pgatour-prod/https://cf-images.us-east-1.prod.boltdns.net/v1/static/6082840763001/9b4738d3-3705-4bf9-b637-e00c890044df/04f05bad-b26c-4247-9d06-269a6ef12310/1200x628/match/image.jpg.jpg",
@@ -477,18 +609,6 @@
    "img_tried": true
   },
   {
-   "follow_id": "england-cricket",
-   "title": "Cricket-Former England captain Stokes among 282 players in IPL 2027 auction",
-   "source": "The Star",
-   "site": "https://www.thestar.com.my",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX3ZvZDJ5cHMyS3pMdEFjSHVWRjB1eXM5d3FuVHRITEJ0UFVzT21uYlNFeWNPTW9JLXlKZHgtWjFRUzZLUkM5ZUNMeF9GQl9pVk9PajVOazk4MzJXS0F1dDdSTHhQMlNQZ3BnQzF1RVZNY2JaT3doZGZPT29uSDh2Z2Z3c1VhWEllRVNQYlF3ZVp0WU15cFlIVEZNaW5aTTg1MklZR25rVVlYWWJWZXJza3cxREl6SmNLUkFtUThVZm1SZ3l0SkE?oc=5",
-   "published_at": "2026-12-03T17:08:00+00:00",
-   "lang": "en",
-   "img_tried": true,
-   "article_url": "https://www.thestar.com.my/sport/cricket/2026/12/04/cricket-former-england-captain-stokes-among-282-players-in-ipl-2027-auction",
-   "image": "https://apicms.thestar.com.my/uploads/images/2026/12/04/4245586.jpg"
-  },
-  {
    "follow_id": "bath",
    "title": "Bath Rugby Vs. Bristol Bears Lineups: Finn Russell, Louis Rees-Zammit Return",
    "source": "Yahoo Sports",
@@ -498,30 +618,6 @@
    "lang": "en",
    "article_url": "https://sports.yahoo.com/general/articles/bath-rugby-vs-bristol-bears-164742654.html",
    "image": "https://s.yimg.com/lo/mysterio/api/90bf83a4193a23bc0165abdb85884b05c1fd5fe351350ca29a8fd9f7b75e613e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fflosports_articles_736%2Fc5ad232797a687dc3f37bedcd35fdc75.jpg_up.jpg",
-   "img_tried": true
-  },
-  {
-   "follow_id": "bath",
-   "title": "Jamie Shillcock joins Bath with immediate effect alongside South African prop",
-   "source": "Rugbypass.com",
-   "site": "https://www.rugbypass.com",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmp5ZTNaY2F3Mkpwd3B3cF9wT1pmTEFKZVhaSjZESXd3endGcHk5RFJ4VWpoSXljTkVXeFlFV19VenlqOGJVUGNCWHJWSllmSU8xWTZLb1BDUEpuY3BvcHFCRFdUWjJlRW1fMENJY1dobEhYYUtSQWozVVlWeTNCQXc4aTUwQTZWYjZEM3VrRjZqcmw1MWpoQndVanYxNTh3M3VsRVlTSUJwa2w4SU5UbTJzeHpNM1hHQzZoaE1HNlRFUQ?oc=5",
-   "published_at": "2026-12-03T16:20:08+00:00",
-   "lang": "en",
-   "article_url": "https://www.rugbypass.com/news/jamie-shillcock-joins-bath-with-immediate-effect-alongside-south-african-prop-etienne-janeke/",
-   "image": "https://eu-cdn.rugbypass.com/wp/wp-content/uploads/2026/12/GettyImages-2185600843-1200x630.jpg",
-   "img_tried": true
-  },
-  {
-   "follow_id": "bath",
-   "title": "Bath Rugby v Bristol Bears team news announcements LIVE: Pat Lam and Johann van Graan name derby squads",
-   "source": "Bristol Live",
-   "site": "https://www.bristolpost.co.uk",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa1EyX0MzdWJRYWU0RGJmeXZaV2dIWlVEXzB6V19QWkVsNkIyOXd2TXkyU2lvVGMyWUs4XzcxYjdNWVg5dVpGNXFmWU9UWXpXQlBHUHRkcTVGc3hXWGV4ZjJhbzcydEd6RW80MThPaUJBdHdHRTkySTNFYlg4V1djR3JuaGRhMENzTEZxUjZ5eXY2T214?oc=5",
-   "published_at": "2026-12-03T16:03:00+00:00",
-   "lang": "en",
-   "article_url": "https://www.bristolpost.co.uk/sport/rugby/rugby-news/bath-bristol-bears-team-news-11264805",
-   "image": "https://i2-prod.bristolpost.co.uk/article10991110.ece/ALTERNATES/s1200d/1_Bristol-Bears-v-Bath-Rugby-Gallagher-PREM.jpg",
    "img_tried": true
   },
   {
@@ -537,66 +633,6 @@
    "img_tried": true
   },
   {
-   "follow_id": "bath",
-   "title": "Bath v Bristol Bears teams: Nations Championship stars return for West Country derby showdown",
-   "source": "Planet Rugby",
-   "site": "https://www.planetrugby.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWXVYbzI0aWdvdlhzVFNnNWhuR2FJaXJPRllzem4xRS1fSGhQLUI1b1E0R0hRV1FUTE1qV2ktWGlybmU0a0hjb24xV1hXSjBmNXRaNGhjcF9mOHlvWlNYVVFsSlF2OElaU2xHVmxvVlNFckp5MkFPNWlkQUtKTE5XS0MzYWU5QXpYSU5jWGNIbTNIQVBQcFVzWXpCRjBpaWQ0eDBUMDhlVjZRVnN3ejlDR0EyLXRWSGM5dmFLNkRyYUd5b00?oc=5",
-   "published_at": "2026-12-03T13:07:48+00:00",
-   "lang": "en",
-   "article_url": "https://www.planetrugby.com/news/bath-v-bristol-bears-teams-nations-championship-stars-return-for-west-country-derby-showdown",
-   "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/03125210/Bath-fly-half-Finn-Russell-and-Bristol-Bears-wing-Louis-Rees-Zammit-Alamy.jpg",
-   "img_tried": true
-  },
-  {
-   "follow_id": "bath",
-   "title": "Prem team news: Beno Obano set for 200th appearance for Bath",
-   "source": "BBC",
-   "site": "https://www.bbc.co.uk",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqNWlGenJzeVVFTmhwZGpCcWRNalpHai1sNC1fVHNQYWd6ZUl3UTAwSU9tTzdJOUxKRmQ2cHp4cWNGUVhnbWxXWXZUTlBMeWNNWHVYdGl3MVlGcEZBeDB5YWFUbVJPNlhGaVcxYlpBVQ?oc=5",
-   "published_at": "2026-12-03T12:41:09+00:00",
-   "lang": "en",
-   "article_url": "https://www.bbc.co.uk/sport/rugby-union/articles/c9p8354prmmzo",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/612a/live/37e21810-ef12-11f1-bd44-5519a705eaf5.jpg",
-   "img_tried": true
-  },
-  {
-   "follow_id": "bath",
-   "title": "Bath v Bristol Bears team news: International stars set for Prem return",
-   "source": "news.bet365.com",
-   "site": "https://news.bet365.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNEdRdlRGZVJ4eEd5OU1YeFlIQnFuV1plZzZSQkN6MXlLMmc0VEREaWlMcENQVzgtdzFSYlF0aGFzQ0JDd0hJSVUxVmhhY2JuWmxaVEkxNnFneTV4MVJVbmhTUzJ6NkozRDdlNndwQlNfQThGZmV1T3ZuMkZDa1pFX0tzV0ZZWDJCTnZMSUVZUE1IajVmeHhZcjFnNFlydThy?oc=5",
-   "published_at": "2026-12-03T12:17:28+00:00",
-   "lang": "en",
-   "article_url": "https://news.bet365.com/en-gb/article/bath-v-bristol-bears-prem-rugby-team-news/2026120311583310011",
-   "image": null,
-   "img_tried": true
-  },
-  {
-   "follow_id": "england-cricket",
-   "title": "Brendon McCullum hails England ‘culture shift’ after successful Australia tour",
-   "source": "The Independent",
-   "site": "https://www.independent.co.uk",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZm9ZT2tUdmIyaWJiNWl0UzBLbV9qaFlQdFR5RHFaQlFOMkw1ZWE0VEhQQkQxaGV4NGJfclZIblFvdXZwUEIwUGtRVGMzN3hVaWx5QmExV040LWtpd3pMNDUwSm9wX20zX3ZJSi1mLTlyU21ZSDJQRzUwVlFqU3J2WmpqREttNzB0c0NldS1uZ1JBb2pEOFc2SjZTalNqYldnblNFazh4Tl9Yb0Vi?oc=5",
-   "published_at": "2026-12-03T11:54:00+00:00",
-   "lang": "en",
-   "img_tried": true,
-   "article_url": "https://www.independent.co.uk/sport/cricket/brendon-mccullum-england-australia-culture-fleming-b3096132.html",
-   "image": "https://static.independent.co.uk/2026/12/03/11/download.-2.?trim=0,0,0,0&width=1200&height=800&crop=1200:800"
-  },
-  {
-   "follow_id": "bath",
-   "title": "Alex Yeabsley treble helps Bath secure hard-earned win in Cardiff ahead of BUCS Super Rugby home double header",
-   "source": "Team Bath",
-   "site": "https://www.teambath.com",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tWjhBdm16ZHc4V21sM1FWVlRWalRiUHc3ZTlOMHJQamhpQ1U0b1B4X1R4ZThsLUlSTHhuYVFnV1BFWWRqcWJ1SGdHQVZ1WUdTa25wV1hMbGtXRVE1TzhXcWtVZjNTQ0V6M29wNWpsU0N2N0M2TldrYlotQQ?oc=5",
-   "published_at": "2026-12-03T11:07:34+00:00",
-   "lang": "en",
-   "article_url": "https://www.teambath.com/2026/12/03/cardiff-bucs-super-rugby-report-11/",
-   "image": null,
-   "img_tried": true
-  },
-  {
    "follow_id": "ubb",
    "title": "Top 14 : le programme du Boxing Day avec l’UBB, la Section Paloise, l’Aviron Bayonnais et le Stade Rochelais",
    "source": "Sud Ouest",
@@ -604,9 +640,9 @@
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOFRsazZBQmNpUDdqalM3VXpieDB2ZUYxemdBc001NThEMlJZcWxaTENmWXB5TFlrZDhhTF9GM1VTYnE3eVl6bmpvTGhYWmM1N2c2Q3dnQlFnQ2hTRGRiaGRnQldDU1VuZGR5MkVIYmVlcHJMZVNDcDYzNlpwbG5xOGh0dk9xVHlyaXByb0dkX0NzeDZQRmdIU0xIV3IyTHNla3UxREZ2cndVQzRsaUE2eF9xNWZnUkRuaW5GeE1oTEZDeFV3dnQwVjlDRFcxcXBod3V2blJUYS1nUzltUzJOYUlGaHdjV2dINFR6cjU4bFg?oc=5",
    "published_at": "2026-12-03T10:45:45+00:00",
    "lang": "fr",
-   "img_tried": true,
    "article_url": "https://www.sudouest.fr/sport/rugby/top14/top-14-le-programme-du-boxing-day-avec-l-ubb-la-section-paloise-l-aviron-bayonnais-et-le-stade-rochelais-31766166.php",
-   "image": "https://media.sudouest.fr/31766166/1200x-1/20260905232535-a14a287.jpg"
+   "image": "https://media.sudouest.fr/31766166/1200x-1/20260905232535-a14a287.jpg",
+   "img_tried": true
   },
   {
    "follow_id": "scotland-rugby",
@@ -616,9 +652,9 @@
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZEpBU2Y0VHpGbkYyT1V4UTRYTnR2RkF2T1FxUzVfMmRULTVuU2gwNVhxTGFqY0Y4eXFsWEpkWDRySDk3U0M2X3dramtXNTh0emNTdFNYZTcwTzZaclliZW1HQXAxWlZPaTczTHp6LU1UejhTQllCMDF1emNNRnY1SGJ5aEwyb3JYV2U2LTNYeUJwZHNiXy1IMlFlTVZMY2dUa01PS0o4ZHNHLTZyY3F3cUdUczBRckZYV19IVGwycU9pTkR0NkFqV05JOWREZlhHRUh4UHk1NU1qRkc1OEVPdDZJb2tzU0VPZG5GRVdVVHY?oc=5",
    "published_at": "2026-12-03T07:30:00+00:00",
    "lang": "en",
-   "img_tried": true,
    "article_url": "https://www.scotsman.com/sport/rugby-union/three-scotland-players-who-improved-their-standing-in-november-and-two-at-risk-of-falling-down-pecking-order-9388247",
-   "image": "https://www.scotsman.com/jpim-static/image/2026/12/02/16/27/GettyImages-2307364991.jpeg?width=1200&auto=webp&quality=75&trim=82,2,56,0&crop="
+   "image": "https://www.scotsman.com/jpim-static/image/2026/12/02/16/27/GettyImages-2307364991.jpeg?width=1200&auto=webp&quality=75&trim=82,2,56,0&crop=",
+   "img_tried": true
   },
   {
    "follow_id": "scotland-rugby",
@@ -628,9 +664,9 @@
    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNb0Z0dWxtei1xMnlKOTItWGZuVTQ2bjNvd1NvbWo2SGhVSnp3bkM1Z0lkMDNzS0VVRjMyMklGTjRwY0c0MnRyVzVkTUV1VXVUa2o3cVFRdzQzc0RJRnJJQkZKQ3lZbkE4a2c0MklfN0tTSWh4OXpzY1F3aWpLd1Vyc1V6aUd2TE9FRTR0dHdTNWpfQlR0RURDN1dMMjR6cy1kTWZFY09MUVdBUWJOZlAwdTlFeFh5dUZWUTE2VDJsUTJEX1lKRmE5SjZWdkJsWGR5VWE2LTdQUGZWUTNVWERsbHRoNmpVUm5xTUU4LTV6eXBnVVAta3BWSU5yVEhHejNCLU4xdkdIblFwOHFhaWdxbzhMdmRGcEk?oc=5",
    "published_at": "2026-12-03T07:27:52+00:00",
    "lang": "en",
-   "img_tried": true,
    "article_url": "https://www.ncnewsonline.com/sports/national_sports/argentina-surges-past-a-flat-scotland-34-26-in-the-nations-championship-rugby-playoffs/article_37b60bb4-3e22-59f9-b413-56a873599d8c.html",
-   "image": "https://bloximages.chicago2.vip.townnews.com/ncnewsonline.com/content/tncms/assets/v3/editorial/6/8e/68e0747c-91b8-570f-a493-115e24e31ad4/6b110ab33ef41.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize"
+   "image": "https://bloximages.chicago2.vip.townnews.com/ncnewsonline.com/content/tncms/assets/v3/editorial/6/8e/68e0747c-91b8-570f-a493-115e24e31ad4/6b110ab33ef41.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
+   "img_tried": true
   },
   {
    "follow_id": "ubb",
@@ -640,9 +676,9 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oWlJxQXowX3RKdng5Rlk0Yl9Gd1E2V0toZHE0bTBNbXVEMlZVek44cFBSZE1kTjJWa3ctUWxybGpKM2xSeXhfQnhnX3F4MDhKYmduUlMzRmx2cktfN0wxV2tTLTJVMFVVN29VaE9R?oc=5",
    "published_at": "2026-12-03T03:49:05+00:00",
    "lang": "fr",
-   "img_tried": true,
    "article_url": "https://www.rugbypass.com/fr/news/effectif-ubb-toulon-top-14/",
-   "image": "https://eu-cdn.rugbypass.com/wp/wp-content/uploads/2026/12/GettyImages-2257393288-e1796258875349-1200x630.jpg"
+   "image": "https://eu-cdn.rugbypass.com/wp/wp-content/uploads/2026/12/GettyImages-2257393288-e1796258875349-1200x630.jpg",
+   "img_tried": true
   },
   {
    "follow_id": "scotland-rugby",
@@ -652,9 +688,9 @@
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQclRqMlFxTXhEUThVRE80RV90ZHlLRTZzdUYwaWFISnRFcXNwZVdXS0xKTEtHZF9Fc2c1bm5HS20yMUtqRllVeWFlR0diREVIOGphMEwzOVF3cHMxN1VtZUIwcjZINjFjOTJsMW9tUGtHWXFBY0lLX05GTE45V29yakR3SDlfQzl1b0xxSHhWTEs3X1N2bnlDb3BSZ3RIbi1BUWdlaEpsWnBOSThiT0xpWW1DalJHWmtFdHRJUWNab29zTnliTjdOZzY2emtHdUVvbWc2TFVQUnBnQzFvUUVyNm5kWQ?oc=5",
    "published_at": "2026-12-02T23:00:00+00:00",
    "lang": "en",
-   "img_tried": true,
    "article_url": "https://www.fifetoday.co.uk/sport/rugby-union/ex-howe-of-fife-no-9-george-horne-tells-of-pride-at-hitting-half-century-of-scotland-rugby-caps-9391109",
-   "image": "https://www.fifetoday.co.uk/webimg/b25lY21zOmY1NDQyNDY3LWJhOTItNDM4MC1hNjcxLTRlNWE1ZDIyZDViZTo2NTIyNzBkNC01MmRmLTRlNGMtYWI1ZC0yMjdhZTQ1ZWM4OWM=.jpg?width=1200&auto=webp&quality=75&crop=3:2,smart&trim="
+   "image": "https://www.fifetoday.co.uk/webimg/b25lY21zOmY1NDQyNDY3LWJhOTItNDM4MC1hNjcxLTRlNWE1ZDIyZDViZTo2NTIyNzBkNC01MmRmLTRlNGMtYWI1ZC0yMjdhZTQ1ZWM4OWM=.jpg?width=1200&auto=webp&quality=75&crop=3:2,smart&trim=",
+   "img_tried": true
   },
   {
    "follow_id": "scotland-rugby",
@@ -664,9 +700,9 @@
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNFY2cVRJUTFZWEZnOW9CV3prT1FnNXRyMWNqVk9UQXNyTTBheXR1S0p1endFWVRJVkp1V1ZaNXV2aDJIWWR2NDEzQW1WRFV1NENFb2ptLVFBVU5ON2h5LVNaS290WGJQZktpVHVZLTcwbV9BY2tGTVQxaUhSMHFCaFFIYklrRVFoemJHS2ROQy1pcGpnOFF4dGhvSk83MERLZDQ2eG9YemptMGZ5ekZSMm9KcllSV3EyWllJTWszMmRwc2JSWGs4ajlINTRyN0wyRmlNdQ?oc=5",
    "published_at": "2026-12-02T21:54:00+00:00",
    "lang": "en",
-   "img_tried": true,
    "article_url": "https://www.scotsman.com/sport/rugby-union/scotland-plan-to-stay-the-course-with-gregor-townsend-as-external-firm-helps-ceo-search-9407765",
-   "image": "https://www.scotsman.com/jpim-static/image/2026/12/02/21/57/21840767.jpeg?width=1200&auto=webp&quality=75&trim=71,9,713,0&crop="
+   "image": "https://www.scotsman.com/jpim-static/image/2026/12/02/21/57/21840767.jpeg?width=1200&auto=webp&quality=75&trim=71,9,713,0&crop=",
+   "img_tried": true
   },
   {
    "follow_id": "ubb",
@@ -688,9 +724,9 @@
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORnRmc05BZGVPX2RIUERNdGpWejNGaUlOajZITHlDWGFnbVE0QnJma0xuOElTR0liOHlsZnU2X2NGSDlRMDZ4QUl6dHNRWHZUZkxNTXhMSkVEbVAzcnVQSjRjbWxyUzlQczNRWFp0RlRsa19neXlGYVNoNlM4dEU3UVFQMFlxNzdaWWlHS2lLTHNZMjhBWk1IcVljb3lNV1oyNFZJZ0h5Vzl0d1V5dDM0TTVjbmhNU0RjVndWN0ZFSElKRHZRQkpFLUxMU1Rxc2VrZ3h3Qk1ibXNCQV9W?oc=5",
    "published_at": "2026-12-02T17:44:18+00:00",
    "lang": "fr",
-   "img_tried": true,
    "article_url": "https://www.sudouest.fr/sport/rugby/bordeaux-begles/top-14-l-ubb-avec-jalibert-poirot-et-woki-pour-preparer-le-deplacement-a-toulon-31758582.php",
-   "image": "https://media.sudouest.fr/31758582/1200x-1/681b8838-013e-4571-b362-9c6dd754a654.jpg"
+   "image": "https://media.sudouest.fr/31758582/1200x-1/681b8838-013e-4571-b362-9c6dd754a654.jpg",
+   "img_tried": true
   },
   {
    "follow_id": "ubb",
@@ -698,46 +734,10 @@
    "source": "UBB",
    "site": "https://www.ubbrugby.com",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQTVnT25yZE84Vld4TzRvTVhsOFZ4VUNKY1loX3JhNDI3aHdFMzNPNjZVTmg1UFpfLVJmTjFla2hrYnJkZU55X2dIV3h5WjJaNXd2TV92MkQyYWFzaVhHOGhzbHBjZWEwVW0zNjFNSG1tR0swSWZ5a1ZSa2QwakRPdEZoUlR2Yk1tcWFaYVEtR2xVeFI0RHZvZ2JkYmpxOHMtVWtGLThVSEFTd0Q0SzZJ?oc=5",
-   "published_at": "2026-12-02T16:45:00+00:00",
+   "published_at": "2026-12-02T16:49:39+00:00",
    "lang": "fr",
    "article_url": "https://www.ubbrugby.com/actualites/10650-generation-ubb-merci-aux-clubs-presents-pour-le-premier-meeting.html",
    "image": "https://www.ubbrugby.com/application/uploads/idev_news/dsc09737.jpg",
-   "img_tried": true
-  },
-  {
-   "follow_id": "ubb",
-   "title": "Deux joueurs de l’UBB dans le XV type mondial de 2026",
-   "source": "Rugby Scapulaire",
-   "site": "https://rugby-scapulaire.com",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWUtMbzBOa1pWVG00M2oxRGFUYW9VZnRIWWNOSFNGalRvQzJhTGV4SEViTkJ3TktaRy04WF9RNDZYSWIxWUdiU3lsbUc3OXRaRnF2V3VGbHNOZU9FaUxyTTEzVDlZQWJaRG4tN29ST0RjcG03OU0wdWVGandBQkgwX00wV0RUM0lVb3lqaWhOMFpHU2xMV0oxdUlIOA?oc=5",
-   "published_at": "2026-12-02T12:00:35+00:00",
-   "lang": "fr",
-   "article_url": "https://rugby-scapulaire.com/breves/196601-deux-joueurs-de-lubb-dans-le-xv-type-mondial-de-2026",
-   "image": "https://rugby-scapulaire.com/wp-content/uploads/rs-social-cards/social-card-196601.png?v=1d6230982e",
-   "img_tried": true
-  },
-  {
-   "follow_id": "ubb",
-   "title": "Top 14 – Bordeaux-Bègles : Verdict confirmé pour Bielle-Biarrey, qui sera opéré et absent quatre mois",
-   "source": "Rugby Addict",
-   "site": "https://www.rugby-addict.com",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbTlKQW5QM2FyazNEenhGaTU3alpmUjFCSlJTdFo5dEhEZTNhRGY2QmEwdzBMUGRkRS1heGJ3U0xNRFZrMnBCbGFwbkVfRURXYXlDV2hjZTZJWmhFaVc2N3ZOOU5BR25NVm5uZEhrS0hkTkxYTWRVMWJMc1dMYVVWVW9CeW1IU2JjZmdqYTFkNXFpUXVSbkw3UUVOb3ZBWkF4WDV1S1Bidlc4U1duQzFNSF9oblRDYlBBQjI3NUhGSjlTSVlIUGg1Q2ZMeHlOMjBmQUFUMUN6MnlEaU5pbGRJWWFmQXc0R0paU3dSSTBTQnBJTVZBSk45WjVjSjVtUQ?oc=5",
-   "published_at": "2026-12-02T11:13:17+00:00",
-   "lang": "en",
-   "img_tried": true,
-   "article_url": "https://www.rugby-addict.com/fr/article/general/top-14-bordeaux-begles-verdict-confirme-pour-bielle-biarrey-qui-sera-opere-et-absent-quatre-mois/6b0ffbcd50b9705ba804aaf5",
-   "image": "https://cdn.mashup-web.com/img/news/6b0ffbcd50b9705ba804aaf5.JPEG"
-  },
-  {
-   "follow_id": "ubb",
-   "title": "Deux joueurs passés par l’UBB retenus avec l’équipe de France à 7 pour le tournoi de Cape Town",
-   "source": "Rugby Scapulaire",
-   "site": "https://rugby-scapulaire.com",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSFVNeGZnR1R6QUxPTkZ2YzF5NklHQ3hqMEdFVjJTME8wR1RfZjN0d1lBUmEtcU53VFBjdk1SWGk5MXdtemhsWDJYTk1CbXV2Z2FNcngyNVZNWHNJSmcwUGRMcHFfYnhfakpSalY0OEh1Z0xUMXl4M0dHRE40RFZsY3N4T1IzbXB3R3hRd21oYy11RlZBTXlxN0Myam9wMUJuVDNhekFqTDdtWEZFVUd1SXBLalhWZDZwTXBWb2pKTWJwNzdQakZDUllyenRSY0ZG?oc=5",
-   "published_at": "2026-12-02T11:00:47+00:00",
-   "lang": "fr",
-   "article_url": "https://rugby-scapulaire.com/breves/196609-deux-joueurs-passes-par-lubb-retenus-avec-lequipe-de-france-a-7-pour-le-tournoi-de-cape-town",
-   "image": "https://rugby-scapulaire.com/wp-content/uploads/rs-social-cards/social-card-196609.png?v=81bb1d1698",
    "img_tried": true
   },
   {
@@ -759,7 +759,10 @@
    "site": "https://www.ruck.co.uk",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTS1VRmNUV0NVMTFYR09DZi1ybFNlZmtzS1Z4MkNlbFdDT0FESkFDcld6cmw2aXhBOEtMM1JtX2pic3VEemlXUFRVR1AtVmtZN3lSVjQ5QnFqeGdNUWk4YXoyRUllQWliMTlZMDV5N0Z1ZUMtb25OT0NLbFJLOHRzenVaT21WVzJ0N0QtcmgzdDhPeXlYOWF0Umd0ZHlfaWtnYV9yMjlwTE56TmV6RXU0?oc=5",
    "published_at": "2026-12-01T09:02:00+00:00",
-   "lang": "en"
+   "lang": "en",
+   "img_tried": true,
+   "article_url": "https://www.ruck.co.uk/france-rugby-news/good-combination-antoine-dupont-names-scotland-star-as-dream-teammate",
+   "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fruck-co-uk%2Fimages%2F2026-12%2Fscreenshot-2026-12-01-at-09-6b0e8cee0d1b9.png"
   },
   {
    "follow_id": "pepperell",
@@ -769,33 +772,6 @@
    "published_at": "2026-12-01T00:05:00+00:00",
    "lang": "en",
    "kind": "podcast"
-  },
-  {
-   "follow_id": "scotland-rugby",
-   "title": "Duhan van der Merwe backed to reclaim Scotland place as challenge laid down",
-   "source": "The Scotsman",
-   "site": "https://www.scotsman.com",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQTkwdFl1UmVIZFhyVFZvWmtRaERtQXl1blNnVXlqckxGLU5WNVV1NlhnVGlOMUVVVk9jaUtOS0EtY3BNM2lZU2puOVAxSDQ3LW9KQUZvM1hlWXUxUEVlYXZsemkyN2lnSXJyVHFvcEFmcDhvWWtOSGhCTVExekpBazVxQXR6LTEtbC02b3pETnZ4YmNjX01pY0wyck9iV1F4SlRYYllpR1lLcEJFcXNzbG1ZYUpoWDhvQmxSLUhOckVWdlkx?oc=5",
-   "published_at": "2026-11-30T20:00:00+00:00",
-   "lang": "en"
-  },
-  {
-   "follow_id": "scotland-rugby",
-   "title": "‘How many times do you draw a line in the sand?’ Kyle Steyn confronts Scotland’s recurring failings",
-   "source": "The Offside Line",
-   "site": "https://www.theoffsideline.com",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSkRzZkMzc2E5bUxLRVZhLUp4ZGNRX2I3Q09LM0pURWd3ak1qVjV3QVlxV20zQVY5ODNrTXdrMnM0UDRHWkZ5UHQtd2x2akE2WGtEa1ozbTVBTHZOcmxESXVRZ3FZZVVrT2hnWkFLdUtPVzFKTEJ1Y09jTXRSVHI1aGNxYUNwSUVCVi16NUxNT2JXUlpHOHM4SlI5UnNsZi1Yb2p5VWZqdURDTjhPTHN4SEFtYnMyZmtmMzN5S3MydGIzcU9EU0E?oc=5",
-   "published_at": "2026-11-30T18:40:42+00:00",
-   "lang": "en"
-  },
-  {
-   "follow_id": "macintyre",
-   "title": "Robert MacIntyre WITB 2021 Masters",
-   "source": "GolfWRX",
-   "site": "https://golfwrx.com",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kN1Y4ZFNlMUU1VkdXejEzbWQxZHhqV1draHpzQi1HM2ZYMTQyckgtNE9vQ09FdExKMk93VExEWnFLeC1tZ0lVRWh2VmwtbEVvSE5JYW50c1N1dlQ2bXhtT1Q5VWxRRkJ3V3NFZUdPOA?oc=5",
-   "published_at": "2026-11-27T18:32:03+00:00",
-   "lang": "en"
   },
   {
    "follow_id": "pepperell",
@@ -1095,38 +1071,38 @@
    "prev_position": null,
    "leaderboard": [
     {
-     "id": "9037",
-     "name": "Matt Fitzpatrick",
-     "pos": null,
-     "to_par": "-7",
-     "prev_pos": null
-    },
-    {
      "id": "10140",
      "name": "Xander Schauffele",
      "pos": null,
-     "to_par": "-6",
+     "to_par": "-10",
      "prev_pos": null
     },
     {
-     "id": "9938",
-     "name": "Sam Burns",
+     "id": "10166",
+     "name": "J.J. Spaun",
      "pos": null,
-     "to_par": "-5",
+     "to_par": "-8",
      "prev_pos": null
     },
     {
      "id": "9478",
      "name": "Scottie Scheffler",
      "pos": null,
-     "to_par": "-5",
+     "to_par": "-8",
      "prev_pos": null
     },
     {
-     "id": "4921329",
-     "name": "Michael Brennan",
+     "id": "9037",
+     "name": "Matt Fitzpatrick",
      "pos": null,
-     "to_par": "-4",
+     "to_par": "-8",
+     "prev_pos": null
+    },
+    {
+     "id": "5860",
+     "name": "Hideki Matsuyama",
+     "pos": null,
+     "to_par": "-7",
      "prev_pos": null
     }
    ],
@@ -1142,14 +1118,14 @@
     "end": "2026-12-06T05:00Z"
    },
    "position": null,
-   "to_par": "-1",
+   "to_par": "+2",
    "round": null
   },
   {
    "follow_id": "bath",
    "kind": "team",
    "source_id": "2553407",
-   "status": "upcoming",
+   "status": "finished",
    "result": null,
    "starts_at": "2026-12-04T19:45:00+00:00",
    "competition": "English Prem Rugby",
@@ -1277,6 +1253,42 @@
   }
  ],
  "highlights": [
+  {
+   "follow_id": "ubb",
+   "title": "Cap sur 𝑻𝒐𝒖𝒍𝒐𝒏 ⚓️",
+   "channel": "Union Bordeaux-Bègles",
+   "video_id": "NdQRc6MXPmQ",
+   "short": true,
+   "published_at": "2026-12-04T18:41:58+00:00",
+   "linked_match": null
+  },
+  {
+   "follow_id": "forebros",
+   "title": "Have you ever had a chip this lucky..",
+   "channel": "Fore Bros Golf",
+   "video_id": "yLXSIC3xYbs",
+   "short": true,
+   "published_at": "2026-12-04T17:00:26+00:00",
+   "linked_match": null
+  },
+  {
+   "follow_id": "england-cricket",
+   "title": "Duckett, Root & Smith Finish Off Monster 371 Target | England v India 1st Test Day 5 Highlights",
+   "channel": "England & Wales Cricket Board",
+   "video_id": "Bso5HHksX2A",
+   "short": false,
+   "published_at": "2026-12-04T15:00:28+00:00",
+   "linked_match": null
+  },
+  {
+   "follow_id": "forebros",
+   "title": "Tag a mate that needs to setup like this..",
+   "channel": "Fore Bros Golf",
+   "video_id": "NWlew4kz2X8",
+   "short": true,
+   "published_at": "2026-12-04T11:30:43+00:00",
+   "linked_match": null
+  },
   {
    "follow_id": "forebros",
    "title": "He completely rattled Ron with this shot..",
@@ -1512,24 +1524,6 @@
    "linked_match": null
   },
   {
-   "follow_id": "forebros",
-   "title": "Tag a mate who putts like this..",
-   "channel": "Fore Bros Golf",
-   "video_id": "ALGBgafS12Q",
-   "short": true,
-   "published_at": "2026-11-26T11:05:18+00:00",
-   "linked_match": null
-  },
-  {
-   "follow_id": "forebros",
-   "title": "Did Ron get inside jimmys head..",
-   "channel": "Fore Bros Golf",
-   "video_id": "o9qh4cUG-Os",
-   "short": true,
-   "published_at": "2026-11-25T18:07:37+00:00",
-   "linked_match": null
-  },
-  {
    "follow_id": "ubb",
    "title": "From Club to Country | Vodacom Bulls v Union Bordeaux Bègles | Investec Champions Cup 2025/26",
    "channel": "Investec Champions Cup (EPCR)",
@@ -1699,24 +1693,9 @@
    "short": true,
    "published_at": "2026-11-02T15:06:55+00:00",
    "linked_match": null
-  },
-  {
-   "follow_id": "ubb",
-   "title": "UBB - Aviron Bayonnais I J8   Top 14",
-   "channel": "Union Bordeaux-Bègles",
-   "video_id": "5klTJPz5QeI",
-   "short": false,
-   "published_at": "2026-11-02T14:36:21+00:00",
-   "linked_match": null
   }
  ],
  "errors": [
-  {
-   "follow_id": "newcastle",
-   "source": "thesportsdb",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "stale": true
-  },
   {
    "follow_id": "newcastle",
    "source": "match details",
